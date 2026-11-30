@@ -17,6 +17,8 @@ import { motion, useMotionValue, useSpring } from "motion/react";
 import Image, { type ImageProps } from "next/image";
 import React from "react";
 
+const subscribeToNothing = () => () => {};
+
 export const ImageZoom: React.ComponentType<ImageProps> = (imageProps) => {
   return (
     <Dialog>
@@ -82,11 +84,11 @@ export const ImageZoomManipulator: React.ComponentType<
   const x = useMotionValue(0);
   const y = useMotionValue(0);
 
-  const [isMounted, setIsMounted] = React.useState(false);
-
-  React.useEffect(() => {
-    setIsMounted(true);
-  }, []);
+  const isMounted = React.useSyncExternalStore(
+    subscribeToNothing,
+    () => true,
+    () => false,
+  );
 
   return (
     <motion.div

@@ -27,5 +27,10 @@ export const reportErrorViaTelegram = async ({
     message = [`Error: ${String(error)}`, `Context: ${context}`].join("\n");
   }
 
-  return await client.telegram.sendMessage(env.TELEGRAM_BOT_CHAT_ID, message);
+  // A failed report must not replace the caller's fallback UI.
+  try {
+    await client.telegram.sendMessage(env.TELEGRAM_BOT_CHAT_ID, message);
+  } catch (reportError) {
+    console.error(reportError);
+  }
 };

@@ -2,7 +2,8 @@ import { CheckIcon, CopyIcon } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import type { ReactNode } from "react";
 import React from "react";
-import { type Element, isInlineCode, useShikiHighlighter } from "react-shiki";
+import type { ExtraProps } from "react-markdown";
+import { useShikiHighlighter } from "react-shiki";
 
 import { useTheme } from "next-themes";
 import { Button } from "./ui/button";
@@ -10,7 +11,7 @@ import { Button } from "./ui/button";
 interface CodeHighlightProps {
   className?: string | undefined;
   children?: ReactNode | undefined;
-  node?: Element | undefined;
+  node?: ExtraProps["node"];
 }
 
 export const CodeHighlight = React.memo(
@@ -20,7 +21,11 @@ export const CodeHighlight = React.memo(
     const code = String(children).trim();
     const language = className?.match(/language-(\w+)/)?.[1];
 
-    const isInline = node ? isInlineCode(node) : false;
+    const isInline = node
+      ? !node.children.some(
+          (child) => child.type === "text" && child.value.includes("\n"),
+        )
+      : false;
 
     const highlightedCode = useShikiHighlighter(
       code,
