@@ -6,17 +6,9 @@ import BanterBubblesTreemapChart, {
 import { BanterBubblesDataResponse } from "./types";
 
 const BanterBubblesTreemap = async () => {
+  let data: Awaited<ReturnType<typeof getBanterBubblesData>>;
   try {
-    const data = await getBanterBubblesData();
-
-    return (
-      <div>
-        <BanterBubblesTreemapChart
-          title="Banter Bubbles Treemap"
-          chartData={data}
-        />
-      </div>
-    );
+    data = await getBanterBubblesData();
   } catch (error) {
     console.error(error);
 
@@ -32,6 +24,15 @@ const BanterBubblesTreemap = async () => {
       </Alert>
     );
   }
+
+  return (
+    <div>
+      <BanterBubblesTreemapChart
+        title="Banter Bubbles Treemap"
+        chartData={data}
+      />
+    </div>
+  );
 };
 
 const getBanterBubblesData = async () => {

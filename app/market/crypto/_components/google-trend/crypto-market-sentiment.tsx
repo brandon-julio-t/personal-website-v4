@@ -15,19 +15,15 @@ const GoogleTrendIndonesiaMarketSentiment = async () => {
     return <Skeleton className="h-96 w-full" />;
   }
 
+  let chartData: ReturnType<
+    typeof aggregateSerpApiGoogleTrendsResponseIntoChartData
+  >;
   try {
-    const chartData = data
+    chartData = data
       ? aggregateSerpApiGoogleTrendsResponseIntoChartData({
           serpApiGoogleTrendsResponse: data,
         })
       : [];
-
-    return (
-      <LineChartForGoogleTrend
-        title="Crypto Market Retail Sentiment"
-        chartData={chartData}
-      />
-    );
   } catch (error) {
     console.error(error);
 
@@ -40,6 +36,13 @@ const GoogleTrendIndonesiaMarketSentiment = async () => {
       </Alert>
     );
   }
+
+  return (
+    <LineChartForGoogleTrend
+      title="Crypto Market Retail Sentiment"
+      chartData={chartData}
+    />
+  );
 };
 
 export default GoogleTrendIndonesiaMarketSentiment;

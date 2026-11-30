@@ -10,17 +10,17 @@ import {
 } from "@/components/ui/card";
 import { TypographySmall } from "@/components/ui/typography";
 import IRepository from "@/interfaces/repository";
+import { useIsClient } from "@/lib/use-is-client";
 import { IconProp } from "@fortawesome/fontawesome-svg-core";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faGlobe } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Link from "next/link";
-import { useEffect, useState } from "react";
 
 const RepositoryCard: React.FunctionComponent<
   React.ComponentProps<"div"> & { repository: IRepository }
 > = ({ repository, ...rest }) => {
-  const [createdAt, setCreatedAt] = useState(repository.createdAt);
+  const isClient = useIsClient();
 
   const toTitleCase = (text: string): string =>
     text.split("-").length === 1
@@ -39,11 +39,10 @@ const RepositoryCard: React.FunctionComponent<
       year: "numeric",
     }).format(new Date(dateString));
 
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      setCreatedAt(toReadableDate(repository.createdAt));
-    }
-  }, [repository.createdAt]);
+  // Format in the viewer's locale after hydration.
+  const createdAt = isClient
+    ? toReadableDate(repository.createdAt)
+    : repository.createdAt;
 
   return (
     <div {...rest}>
