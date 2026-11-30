@@ -17,10 +17,9 @@ const contributions = [
     merged: 13,
     description: (
       <>
-        Fixes found while running OpenClaw in production for WhatsApp
-        assistants: dropped webhook deliveries during crash-loop recovery,
-        credential exposure in MCP inspection, and lost conversation history
-        during tool continuations.
+        Dropped webhook deliveries during crash-loop recovery, credential
+        exposure in MCP inspection, and lost conversation history during tool
+        continuations.
       </>
     ),
   },
