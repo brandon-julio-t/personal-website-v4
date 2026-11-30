@@ -15,10 +15,13 @@ export const workExperiences = [
   {
     companyName: "Farmio",
     companyUrl: "https://farmio.io",
-    period: "2024 - present",
-    jobTitle: "Senior Software Engineer",
+    period: "2023 - present",
+    jobTitle: "Technical Lead, AI & Platform",
     description: (
       <>
+        Joined as a Software Engineer in 2023, became Senior Software Engineer
+        in 2024 and Technical Lead, AI & Platform in 2025, leading architecture,
+        AI systems, and production operations across Singapore and Hong Kong.
         Developing a comprehensive ERP platform designed to help businesses
         operate more efficiently and scale to serve more customers, featuring
         modules for order management, invoicing, payment reconciliation, credit

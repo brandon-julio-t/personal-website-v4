@@ -30,7 +30,9 @@ const Footer = () => {
         </section>
 
         <BlurFade delay={(credits.length + 1) * 0.025} inView>
-          <TypographyMuted className="text-center">&copy; 2024</TypographyMuted>
+          <TypographyMuted className="text-center">
+            &copy; {new Date().getFullYear()}
+          </TypographyMuted>
         </BlurFade>
       </div>
 

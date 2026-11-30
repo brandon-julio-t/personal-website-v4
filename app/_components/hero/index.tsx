@@ -19,10 +19,12 @@ export default function Hero() {
       <BlurFade delay={0.1} inView>
         <section className="flex flex-col gap-1">
           {[
-            <>Building polished UI/UX in both web and mobile application.</>,
             <>
-              Experimenting with AI to build product solutions to help business
-              scale.
+              Building AI agents and the platforms that run them in production.
+            </>,
+            <>
+              Contributing to open source, including OpenClaw, Effect, and T3
+              Code.
             </>,
             <>
               Tinkering with{" "}
@@ -36,7 +38,7 @@ export default function Hero() {
               in spare time.
             </>,
             <>
-              <span className="italic">Pragmatic</span> Software Engineer at{" "}
+              <span className="italic">Pragmatic</span> Technical Lead at{" "}
               <Button
                 variant="link"
                 className="h-fit p-0 text-base underline"

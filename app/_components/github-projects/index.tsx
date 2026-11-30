@@ -111,6 +111,7 @@ const gql = `
       repositories(
         affiliations: OWNER
         first: 6
+        isFork: false
         orderBy: {field: CREATED_AT, direction: DESC}
         ownerAffiliations: OWNER
         privacy: PUBLIC
