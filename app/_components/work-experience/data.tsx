@@ -102,8 +102,8 @@ export const workExperiences = [
   {
     companyName: "BINUS University",
     companyUrl: "https://binus.ac.id",
-    period: "2020 - 2023",
-    jobTitle: "Fullstack Engineer",
+    period: "2021 - 2023",
+    jobTitle: "Full-Stack Engineer, Research & Development",
     description: (
       <>
         Joined the Research and Development Team after a year as a teaching
@@ -177,7 +177,7 @@ export const workExperiences = [
     companyName: "BINUS University",
     companyUrl: "https://binus.ac.id",
     period: "2020 - 2021",
-    jobTitle: "Teaching Assistant",
+    jobTitle: "Junior Laboratory Assistant",
     description: (
       <>
         Teaching practicum subjects, participating in teaching qualification
