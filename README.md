@@ -32,3 +32,16 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Add a case study
+
+This repository is public, so commit only content that is ready for anyone to read.
+
+1. Copy `content/work/coming-soon.md` to `content/work/<slug>.md` and fill in the front matter. Every field in the sample is required except `draft`. Add `order: 1`, `order: 2` and so on to set the position on `/work`.
+2. Put images and videos in `public/work/<slug>/` and reference them as `/work/<slug>/<file>`.
+   - Image or video: `![Alt text](/work/<slug>/orders.webp "Optional caption")`, on its own line.
+   - Each `name.mp4` needs a poster beside it called `name.webp`, with the same proportions.
+   - Add `#sample` to the end of a file's URL to show "Illustration with sample data".
+3. `draft: true` shows the page in development and Vercel previews only. Remove it to publish.
+
+Projects without a case study are listed in `content/more-projects.ts`.

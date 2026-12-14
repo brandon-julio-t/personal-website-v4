@@ -5,12 +5,12 @@ import { ChevronLeftIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-export const NavigationHeader = () => {
+export const NavigationHeader = ({ indexHref }: { indexHref: string }) => {
   const pathname = usePathname();
 
-  const isIndex = pathname === "/components";
+  const isIndex = pathname === indexHref;
 
-  const href = isIndex ? "/" : "/components";
+  const href = isIndex ? "/" : indexHref;
 
   return (
     <nav>
