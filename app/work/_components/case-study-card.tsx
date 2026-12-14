@@ -7,9 +7,8 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import type { WorkPage } from "@/lib/work";
-import Image from "next/image";
 import Link from "next/link";
-import { DataLabel } from "./media-frame";
+import { CoverImage } from "./cover-image";
 
 export function CaseStudyCard({
   caseStudy,
@@ -18,25 +17,19 @@ export function CaseStudyCard({
   caseStudy: WorkPage;
   preload: boolean;
 }) {
-  const { slug, draft, title, period, role, summary, results, cover } =
-    caseStudy;
+  const { slug, draft, title, period, role, summary, results } = caseStudy;
 
   return (
-    <Card className="hover:border-ring has-[a:focus-visible]:border-ring has-[a:focus-visible]:ring-ring/50 relative gap-4 overflow-hidden pt-0 transition has-[a:focus-visible]:ring-[3px]">
-      <div className="bg-muted relative aspect-video border-b">
-        <Image
-          src={cover.src}
-          alt={caseStudy.coverAlt}
-          fill
-          sizes="(min-width: 42rem) 40rem, 100vw"
-          preload={preload}
-          fetchPriority={preload ? "high" : undefined}
-          className="object-cover"
-        />
-      </div>
+    <Card className="group hover:border-ring has-[a:focus-visible]:border-ring has-[a:focus-visible]:ring-ring/50 relative h-full gap-4 overflow-hidden pt-0 transition-colors has-[a:focus-visible]:ring-[3px]">
+      <CoverImage
+        page={caseStudy}
+        sizes="(min-width: 64rem) 31rem, (min-width: 48rem) 50vw, 100vw"
+        preload={preload}
+        className="border-b"
+      />
 
       <CardHeader>
-        <CardTitle className="flex min-w-0 flex-row flex-wrap items-center gap-2 text-lg">
+        <CardTitle className="flex min-w-0 flex-row flex-wrap items-center gap-2 text-lg/snug">
           <h3 className="min-w-0 wrap-anywhere">
             <Link
               href={`/work/${slug}`}
@@ -60,7 +53,6 @@ export function CaseStudyCard({
             <li key={result}>{result}</li>
           ))}
         </ul>
-        {cover.label && <DataLabel>{cover.label}</DataLabel>}
       </CardContent>
     </Card>
   );

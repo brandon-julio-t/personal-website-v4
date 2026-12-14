@@ -216,7 +216,7 @@ export const moreProjects: {
         role: "Individual contributor",
         stack: "TypeScript, open source",
         result:
-          "90+ contributions across 20+ projects, counting fixes, reports and tests. See my GitHub profile.",
+          "{{contributions}} contributions across {{projects}} projects, counting fixes, reports and tests. See my GitHub profile.",
       },
     ],
   },

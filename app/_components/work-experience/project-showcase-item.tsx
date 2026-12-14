@@ -46,7 +46,16 @@ export const ProjectShowcaseItem: React.ComponentType<{
       )}
 
       {project.images.length > 0 && (
-        <Carousel plugins={[Autoplay()]} className="mx-auto w-full">
+        <Carousel
+          plugins={[
+            Autoplay({
+              breakpoints: {
+                "(prefers-reduced-motion: reduce)": { active: false },
+              },
+            }),
+          ]}
+          className="mx-auto w-full"
+        >
           <CarouselContent>
             {project.images.map((image, idx) => (
               <Dialog key={idx}>

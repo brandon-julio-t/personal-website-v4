@@ -1,4 +1,3 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { TypographyH4 } from "@/components/ui/typography";
@@ -16,11 +15,9 @@ const GithubProjects: React.FunctionComponent = async () => {
 
   return (
     <section className="flex flex-col gap-4">
-      <BlurFade inView>
-        <TypographyH4 className="text-center" asChild>
-          <h2>GitHub Projects</h2>
-        </TypographyH4>
-      </BlurFade>
+      <TypographyH4 className="text-center" asChild>
+        <h2>GitHub Projects</h2>
+      </TypographyH4>
 
       {error ? (
         <Alert className="mx-auto my-8 max-w-(--breakpoint-md)">
@@ -52,14 +49,14 @@ const GithubProjects: React.FunctionComponent = async () => {
         </>
       )}
 
-      <BlurFade inView className="mx-auto w-full max-w-none sm:max-w-xs">
+      <div className="mx-auto w-full max-w-none sm:max-w-xs">
         <Button variant="outline" className="w-full" asChild>
           <Link href="http://github.com/brandon-julio-t" target="_blank">
             View more
             <ExternalLinkIcon />
           </Link>
         </Button>
-      </BlurFade>
+      </div>
     </section>
   );
 };

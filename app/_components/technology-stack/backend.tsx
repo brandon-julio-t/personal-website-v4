@@ -1,4 +1,3 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { TypographyMuted, TypographyP } from "@/components/ui/typography";
 import { faLaravel } from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -7,11 +6,9 @@ import ListItem from "./list-item";
 export default function Backend() {
   return (
     <section className="text-left">
-      <BlurFade inView>
-        <TypographyMuted asChild>
-          <h3>Back-end</h3>
-        </TypographyMuted>
-      </BlurFade>
+      <TypographyMuted asChild>
+        <h3>Back-end</h3>
+      </TypographyMuted>
 
       <ul className="my-1">
         <ListItem>

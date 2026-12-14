@@ -1,0 +1,98 @@
+[
+  {
+    "owner": "openclaw",
+    "name": "wacli",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/252820863?v=4",
+    "merged": 21,
+    "stars": 396136
+  },
+  {
+    "owner": "Effect-TS",
+    "name": "effect",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/77678942?v=4",
+    "merged": 6,
+    "stars": 17944
+  },
+  {
+    "owner": "pingdotgg",
+    "name": "t3code",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
+    "merged": 5,
+    "stars": 99793
+  },
+  {
+    "owner": "PostHog",
+    "name": "posthog-js",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/60330232?v=4",
+    "merged": 2,
+    "stars": 41549
+  },
+  {
+    "owner": "pkgxdev",
+    "name": "pantry",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/140643783?v=4",
+    "merged": 2,
+    "stars": 201
+  },
+  {
+    "owner": "anomalyco",
+    "name": "opencode",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
+    "merged": 1,
+    "stars": 232940
+  },
+  {
+    "owner": "visgl",
+    "name": "deck.gl",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/46735142?v=4",
+    "merged": 1,
+    "stars": 14887
+  },
+  {
+    "owner": "WhiskeySockets",
+    "name": "Baileys",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/131354555?v=4",
+    "merged": 1,
+    "stars": 11951
+  },
+  {
+    "owner": "ibelick",
+    "name": "motion-primitives",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/14288396?u=73ee6fdd46dbab7bed83493f5f448654ff2d7f06&v=4",
+    "merged": 1,
+    "stars": 7197
+  },
+  {
+    "owner": "jdx",
+    "name": "pitchfork",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/216188?u=6659f502cebaf7b75fd5e20ceba4bdb3f68ef67a&v=4",
+    "merged": 1,
+    "stars": 740
+  },
+  {
+    "owner": "reactjs",
+    "name": "id.react.dev",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/6412038?v=4",
+    "merged": 1,
+    "stars": 329
+  },
+  {
+    "owner": "dependabot",
+    "name": "proxy",
+    "description": "",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/27347476?v=4",
+    "merged": 1,
+    "stars": 145
+  }
+]

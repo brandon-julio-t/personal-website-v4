@@ -1,7 +1,6 @@
 "use client";
 
 import Skeleton from "@/components/common/skeleton";
-import BlurFade from "@/components/magicui/blur-fade";
 import { TypographyMuted } from "@/components/ui/typography";
 import IRepository from "@/interfaces/repository";
 import { FunctionComponent } from "react";
@@ -14,23 +13,19 @@ const CardsContainer: FunctionComponent<{
 }> = ({ title, repositories, isLoading }) => {
   return (
     <div>
-      <BlurFade inView>
-        <TypographyMuted className="text-center text-base" asChild>
-          <h3>{title}</h3>
-        </TypographyMuted>
-      </BlurFade>
+      <TypographyMuted className="text-center text-base" asChild>
+        <h3>{title}</h3>
+      </TypographyMuted>
 
       <div className="columns-1 space-y-4 md:columns-2">
         {isLoading
           ? Array.from({ length: 6 }).map((_, idx) => (
-              <BlurFade key={idx} inView>
-                <Skeleton className="mx-auto h-48 w-full" />
-              </BlurFade>
+              <Skeleton key={idx} className="mx-auto h-48 w-full" />
             ))
           : repositories.map((repository, idx) => (
-              <BlurFade key={idx} inView className="my-4 size-full">
+              <div key={idx} className="my-4 size-full">
                 <RepositoryCard repository={repository} className="size-full" />
-              </BlurFade>
+              </div>
             ))}
       </div>
     </div>

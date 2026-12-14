@@ -1,4 +1,3 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { AWSIcon } from "@/components/ui/devicons";
 import { TypographyMuted, TypographyP } from "@/components/ui/typography";
 import ListItem from "./list-item";
@@ -6,11 +5,9 @@ import ListItem from "./list-item";
 export default function Cloud() {
   return (
     <section className="text-left">
-      <BlurFade inView>
-        <TypographyMuted asChild>
-          <h3>Cloud</h3>
-        </TypographyMuted>
-      </BlurFade>
+      <TypographyMuted asChild>
+        <h3>Cloud</h3>
+      </TypographyMuted>
 
       <ul className="my-1">
         <ListItem>

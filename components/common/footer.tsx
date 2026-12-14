@@ -2,7 +2,6 @@
 
 import { useTheme } from "next-themes";
 import Link from "next/link";
-import BlurFade from "../magicui/blur-fade";
 import { SparklesCore } from "../ui.aceternity/sparkles";
 import { Button } from "../ui/button";
 import { TypographyMuted } from "../ui/typography";
@@ -15,25 +14,22 @@ const Footer = () => {
       <div className="flex flex-col gap-4">
         <section className="flex flex-col md:flex-row md:flex-wrap md:justify-center">
           {credits.map((credit, idx) => (
-            <BlurFade key={idx} delay={idx * 0.025} inView>
-              <Button
-                variant="link"
-                className="text-muted-foreground w-full text-center"
-                asChild
-              >
-                <Link href={credit.href} target="_blank">
-                  {credit.name}
-                </Link>
-              </Button>
-            </BlurFade>
+            <Button
+              key={idx}
+              variant="link"
+              className="text-muted-foreground w-full text-center"
+              asChild
+            >
+              <Link href={credit.href} target="_blank">
+                {credit.name}
+              </Link>
+            </Button>
           ))}
         </section>
 
-        <BlurFade delay={(credits.length + 1) * 0.025} inView>
-          <TypographyMuted className="text-center">
-            &copy; {new Date().getFullYear()}
-          </TypographyMuted>
-        </BlurFade>
+        <TypographyMuted className="text-center">
+          &copy; {new Date().getFullYear()}
+        </TypographyMuted>
       </div>
 
       <div className="relative h-40 w-full">

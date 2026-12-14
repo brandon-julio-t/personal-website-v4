@@ -1,4 +1,3 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { SQLiteIcon } from "@/components/ui/devicons";
 import { TypographyMuted, TypographyP } from "@/components/ui/typography";
 import ListItem from "./list-item";
@@ -7,11 +6,9 @@ export default function Database() {
   return (
     <section className="text-left">
       <section className="mb-2">
-        <BlurFade inView>
-          <TypographyMuted asChild>
-            <h3>SQL</h3>
-          </TypographyMuted>
-        </BlurFade>
+        <TypographyMuted asChild>
+          <h3>SQL</h3>
+        </TypographyMuted>
 
         <ul className="my-1">
           <ListItem>
@@ -164,11 +161,9 @@ export default function Database() {
       </section>
 
       <section className="my-2">
-        <BlurFade inView>
-          <TypographyMuted asChild>
-            <h3>NoSQL</h3>
-          </TypographyMuted>
-        </BlurFade>
+        <TypographyMuted asChild>
+          <h3>NoSQL</h3>
+        </TypographyMuted>
 
         <ul className="my-1">
           <ListItem>

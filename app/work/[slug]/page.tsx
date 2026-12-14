@@ -1,4 +1,3 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { Badge } from "@/components/ui/badge";
 import {
   TypographyH3,
@@ -39,65 +38,55 @@ export default async function Page({ params }: PageProps<"/work/[slug]">) {
   if (!page) notFound();
 
   return (
-    <main className="flex flex-col gap-8">
-      <BlurFade>
-        <header className="flex flex-col gap-4">
-          <div className="flex flex-col gap-1">
-            <div className="flex flex-row flex-wrap items-center gap-2">
-              <TypographyH3 asChild>
-                <h1 className="min-w-0 wrap-anywhere">{page.title}</h1>
-              </TypographyH3>
-              {page.draft && <Badge variant="outline">DRAFT</Badge>}
-            </div>
-            <div className="flex flex-row flex-wrap justify-between gap-x-4">
-              <TypographyMuted>{page.role}</TypographyMuted>
-              <TypographyMuted className="italic">
-                {page.period}
-              </TypographyMuted>
-            </div>
+    <main className="flex scroll-mt-40 flex-col gap-8">
+      <header className="flex flex-col gap-4">
+        <div className="flex flex-col gap-1">
+          <div className="flex flex-row flex-wrap items-center gap-2">
+            <TypographyH3 asChild>
+              <h1 className="min-w-0 wrap-anywhere">{page.title}</h1>
+            </TypographyH3>
+            {page.draft && <Badge variant="outline">DRAFT</Badge>}
           </div>
+          <div className="flex flex-row flex-wrap justify-between gap-x-4">
+            <TypographyMuted>{page.role}</TypographyMuted>
+            <TypographyMuted className="italic">{page.period}</TypographyMuted>
+          </div>
+        </div>
 
-          <TypographyP className="wrap-anywhere">{page.summary}</TypographyP>
+        <TypographyP className="wrap-anywhere">{page.summary}</TypographyP>
 
-          <ul aria-label="Stack" className="flex flex-row flex-wrap gap-1.5">
-            {page.stack.map((item) => (
-              <li key={item} className="flex">
-                <Badge variant="outline" className="font-semibold">
-                  {item}
-                </Badge>
-              </li>
-            ))}
-          </ul>
-        </header>
-      </BlurFade>
+        <ul aria-label="Stack" className="flex flex-row flex-wrap gap-1.5">
+          {page.stack.map((item) => (
+            <li key={item} className="flex">
+              <Badge variant="outline" className="font-semibold">
+                {item}
+              </Badge>
+            </li>
+          ))}
+        </ul>
+      </header>
 
-      <BlurFade delay={0.1}>
-        <MediaFrame
-          media={page.cover}
-          alt={page.coverAlt}
-          caption={page.coverCaption}
-          preload
-        />
-      </BlurFade>
+      <MediaFrame
+        media={page.cover}
+        alt={page.coverAlt}
+        caption={page.coverCaption}
+        preload
+      />
 
       {page.results.length > 0 && (
-        <BlurFade inView>
-          <section className="flex flex-col gap-2">
-            <TypographyH4 asChild>
-              <h2>Key results</h2>
-            </TypographyH4>
-            <ul className="ml-6 list-disc text-base/relaxed">
-              {page.results.map((result) => (
-                <li key={result}>{result}</li>
-              ))}
-            </ul>
-          </section>
-        </BlurFade>
+        <section className="flex flex-col gap-2">
+          <TypographyH4 asChild>
+            <h2>Key results</h2>
+          </TypographyH4>
+          <ul className="ml-6 list-disc text-base/relaxed">
+            {page.results.map((result) => (
+              <li key={result}>{result}</li>
+            ))}
+          </ul>
+        </section>
       )}
 
-      <BlurFade inView>
-        <WorkPageBody content={page.content} media={page.media} />
-      </BlurFade>
+      <WorkPageBody content={page.content} media={page.media} />
     </main>
   );
 }

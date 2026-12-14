@@ -8,7 +8,6 @@ import {
 import { faFileAlt } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Link from "next/link";
-import BlurFade from "../magicui/blur-fade";
 import { Button } from "../ui/button";
 import { DarkModeToggle } from "../ui/dark-mode-toggle";
 
@@ -50,34 +49,32 @@ const contacts = [
   // },
 ];
 
-export default function Contacts({ delay }: { delay?: number }) {
+export default function Contacts() {
   return (
-    <BlurFade delay={delay} inView>
-      <div className="mx-auto flex w-fit flex-row items-center justify-between gap-0.5 rounded-xl border p-1.5">
-        <div className="flex flex-row items-center justify-between gap-0.5">
-          {contacts.map((contact, idx) => (
-            <div key={idx} className="last:mr-2">
-              <Button
-                variant="ghost"
-                size="icon"
-                aria-label={contact.title}
-                title={contact.title}
+    <div className="mx-auto flex w-fit flex-row items-center justify-between gap-0.5 rounded-xl border p-1.5">
+      <div className="flex flex-row items-center justify-between gap-0.5">
+        {contacts.map((contact, idx) => (
+          <div key={idx} className="last:mr-2">
+            <Button
+              variant="ghost"
+              size="icon"
+              aria-label={contact.title}
+              title={contact.title}
+            >
+              <Link
+                href={contact.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="scale-150"
               >
-                <Link
-                  href={contact.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="scale-150"
-                >
-                  <FontAwesomeIcon icon={contact.icon as IconProp} size="1x" />
-                </Link>
-              </Button>
-            </div>
-          ))}
-        </div>
-
-        <DarkModeToggle />
+                <FontAwesomeIcon icon={contact.icon as IconProp} size="1x" />
+              </Link>
+            </Button>
+          </div>
+        ))}
       </div>
-    </BlurFade>
+
+      <DarkModeToggle />
+    </div>
   );
 }

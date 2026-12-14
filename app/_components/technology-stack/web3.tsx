@@ -1,4 +1,3 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { TypographyMuted, TypographyP } from "@/components/ui/typography";
 import { IconProp } from "@fortawesome/fontawesome-svg-core";
 import { faEthereum } from "@fortawesome/free-brands-svg-icons";
@@ -8,11 +7,9 @@ import ListItem from "./list-item";
 export default function Web3() {
   return (
     <section className="text-left">
-      <BlurFade inView>
-        <TypographyMuted asChild>
-          <h3>Web3 / Blockchain</h3>
-        </TypographyMuted>
-      </BlurFade>
+      <TypographyMuted asChild>
+        <h3>Web3 / Blockchain</h3>
+      </TypographyMuted>
 
       <ul className="my-1">
         <ListItem>

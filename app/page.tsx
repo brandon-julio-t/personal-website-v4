@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <main className="container my-6 flex max-w-2xl flex-col gap-12 md:my-8 lg:my-16 xl:my-24">
       <Hero />
-      <Contacts delay={0.2} />
+      <Contacts />
       <WorkExperience />
       <OpenSource />
       <GithubProjects />

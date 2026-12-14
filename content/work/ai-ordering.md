@@ -1,5 +1,5 @@
 ---
-title: "AI ordering: from a three-week prototype to 85% of orders"
+title: "AI ordering: 99.8% of orders created without anyone typing them"
 period: "Jul 2023 to present"
 role: "Software Engineer, then Senior Software Engineer, now Technical Lead at Farmio"
 stack: ["TypeScript", "Effect", "Bun", "PostgreSQL", "OpenAI models", "Vercel AI SDK", "OpenAI Agents SDK", "Next.js", "React"]

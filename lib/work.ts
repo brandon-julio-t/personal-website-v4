@@ -2,6 +2,7 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import { parse } from "yaml";
+import { fillContributionTotals } from "./open-source";
 
 /** Folders in `content/`. */
 const CASE_STUDIES = "work";
@@ -49,6 +50,8 @@ export interface WorkPage extends Omit<FrontMatter, "cover" | "results"> {
   slug: string;
   results: string[];
   cover: Media;
+  /** A tiny copy of the cover, shown until the real one loads. */
+  coverBlur: string;
   content: string;
   /** Keyed by the URL as written in the Markdown. */
   media: Record<string, Media>;
@@ -92,9 +95,8 @@ async function readPages(folder: string, slug?: string) {
 }
 
 async function readPage(folder: string, file: string): Promise<WorkPage> {
-  const source = await readFile(
-    path.join(process.cwd(), "content", folder, file),
-    "utf8",
+  const source = await fillContributionTotals(
+    await readFile(path.join(process.cwd(), "content", folder, file), "utf8"),
   );
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
   if (!match) throw new Error(`content/${folder}/${file} has no front matter`);
@@ -115,11 +117,14 @@ async function readPage(folder: string, file: string): Promise<WorkPage> {
     ([, url]) => url,
   );
 
+  const cover = await readMedia(frontMatter.cover);
+
   return {
     ...frontMatter,
     results: frontMatter.results ?? [],
     slug: path.basename(file, ".md"),
-    cover: await readMedia(frontMatter.cover),
+    cover,
+    coverBlur: await readBlur(cover.src),
     content,
     media: Object.fromEntries(
       await Promise.all(
@@ -146,4 +151,13 @@ async function readMedia(url: string): Promise<Media> {
   ).metadata();
 
   return { src, poster, width, height, label: LABELS[fragment] };
+}
+
+async function readBlur(src: string) {
+  const blur = await sharp(path.join(PUBLIC_DIRECTORY, src))
+    .resize(16)
+    .webp({ quality: 40 })
+    .toBuffer();
+
+  return `data:image/webp;base64,${blur.toString("base64")}`;
 }
