@@ -5,7 +5,7 @@ import Link from "next/link";
 import { CoverImage } from "./cover-image";
 
 export async function ProjectCard({
-  project: { title, summary, role, result },
+  project: { title, summary, role, stack, result },
   page,
 }: {
   project: Project;
@@ -20,9 +20,10 @@ export async function ProjectCard({
             {title}
           </h4>
         </div>
-        <p className="text-muted-foreground p-3 leading-relaxed wrap-anywhere sm:p-4">
-          {summary}
-        </p>
+        <div className="text-muted-foreground flex flex-col gap-1 p-3 wrap-anywhere sm:p-4">
+          <p className="leading-relaxed">{summary}</p>
+          {stack && <p className="text-xs max-sm:hidden">{stack}</p>}
+        </div>
       </li>
     );
   }

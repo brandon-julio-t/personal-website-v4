@@ -1,8 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // These pages refresh daily, so the server needs the files they are built from.
+  // These pages refresh on the server, so it needs the files they are built from.
   outputFileTracingIncludes: {
+    "/": ["./content/**", "./public/work/**/*.webp"],
     "/work/**": ["./content/**", "./public/work/**/*.webp"],
     "/work": ["./content/**", "./public/work/**/*.webp"],
   },

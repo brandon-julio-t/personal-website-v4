@@ -530,12 +530,43 @@ export const moreProjects: {
       {
         title: "Tourist Destination Ticket War",
         summary:
-          "Internal app where employees competed for company holiday destinations.",
+          "Internal app where employees raced to pick their company holiday destination. Built to carry 100 people at once and count every vote exactly once.",
+        stack: "React, TypeScript, Laravel, database locking",
       },
       {
         title: "Messier",
         summary:
-          "Scheduling, KPI and course management for laboratory activities.",
+          "The platform behind BINUS lab classes. Maintained and optimized it, and added features for teaching assistant tasks, schedules, KPIs, student results and course information.",
+        stack: "C#, .NET, SQL Server",
+      },
+    ],
+  },
+  {
+    era: "Junior Laboratory Assistant at BINUS University",
+    period: "2020 - 2021",
+    projects: [
+      {
+        title: "Steam clone",
+        summary:
+          "A web app modelled on Steam, with an Angular front end, a Go back end and automated builds.",
+        stack: "Angular, Go, CI/CD",
+      },
+      {
+        title: "Reddit clone for Android",
+        summary:
+          "A mobile app with profiles, threads, votes and comments, backed by Firebase.",
+        stack: "Kotlin, Android Studio, Firebase",
+      },
+      {
+        title: "Banking desktop app",
+        summary:
+          "Queue tickets, money transfers and ledger accounting, designed in UML first.",
+        stack: "C#, .NET, UML",
+      },
+      {
+        title: "Souls-like tower defense",
+        summary: "A 3D game that mixes tower defense with souls-like combat.",
+        stack: "Unity, C#",
       },
     ],
   },
