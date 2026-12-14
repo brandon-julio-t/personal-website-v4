@@ -17,14 +17,17 @@ const CardsContainer: FunctionComponent<{
         <h3>{title}</h3>
       </TypographyMuted>
 
-      <div className="columns-1 space-y-4 md:columns-2">
+      <div className="mt-4 columns-1 md:columns-2">
         {isLoading
           ? Array.from({ length: 6 }).map((_, idx) => (
-              <Skeleton key={idx} className="mx-auto h-48 w-full" />
+              <Skeleton
+                key={idx}
+                className="mx-auto mb-4 h-48 w-full break-inside-avoid"
+              />
             ))
           : repositories.map((repository, idx) => (
-              <div key={idx} className="my-4 size-full">
-                <RepositoryCard repository={repository} className="size-full" />
+              <div key={idx} className="mb-4 break-inside-avoid">
+                <RepositoryCard repository={repository} />
               </div>
             ))}
       </div>

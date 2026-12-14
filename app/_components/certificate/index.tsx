@@ -56,7 +56,7 @@ export default function Certificate() {
 
       <div className="mt-2 columns-1 md:columns-2">
         {regulars.map((certificate, idx) => (
-          <div key={idx} className="py-2">
+          <div key={idx} className="break-inside-avoid py-2">
             <CertificateImage src={certificate.src} alt={certificate.label} />
           </div>
         ))}
