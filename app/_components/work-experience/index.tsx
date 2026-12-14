@@ -1,5 +1,7 @@
 import BlurFade from "@/components/magicui/blur-fade";
+import { Button } from "@/components/ui/button";
 import { TypographyH4 } from "@/components/ui/typography";
+import Link from "next/link";
 import { workExperiences } from "./data";
 import { WorkExperienceSection } from "./item";
 
@@ -21,6 +23,12 @@ export default function WorkExperience() {
           );
         })}
       </section>
+
+      <BlurFade inView className="mx-auto w-full max-w-none sm:max-w-xs">
+        <Button variant="outline" className="w-full" asChild>
+          <Link href="/work">View case studies</Link>
+        </Button>
+      </BlurFade>
     </section>
   );
 }

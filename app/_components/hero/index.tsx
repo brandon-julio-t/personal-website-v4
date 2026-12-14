@@ -27,6 +27,17 @@ export default function Hero() {
               Code.
             </>,
             <>
+              Writing case studies of my{" "}
+              <Button
+                variant="link"
+                className="h-fit p-0 text-base underline"
+                asChild
+              >
+                <Link href="/work">work</Link>
+              </Button>
+              .
+            </>,
+            <>
               Tinkering with{" "}
               <Button
                 variant="link"

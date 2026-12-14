@@ -3,7 +3,7 @@
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 import React from "react";
-import ReactMarkdown from "react-markdown";
+import ReactMarkdown, { type Components } from "react-markdown";
 import rehypeRaw from "rehype-raw";
 import remarkGfm from "remark-gfm";
 import { CodeHighlight } from "./code-highlighter";
@@ -12,13 +12,14 @@ import { Table, TableCell, TableHead, TableRow } from "./ui/table";
 
 interface MarkdownProps {
   content: string;
+  components?: Components;
 }
 
 const getHeadingId = (children: React.ReactNode) => {
   return children?.toString()?.toLowerCase().replaceAll(" ", "-");
 };
 
-const Markdown = React.memo<MarkdownProps>(({ content }) => {
+const Markdown = React.memo<MarkdownProps>(({ content, components }) => {
   return (
     <>
       <style global jsx>
@@ -126,6 +127,7 @@ const Markdown = React.memo<MarkdownProps>(({ content }) => {
           em: ({ className, ...props }) => (
             <em className={cn("italic", className)} {...props} />
           ),
+          ...components,
         }}
       >
         {content}
