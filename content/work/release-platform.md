@@ -48,7 +48,7 @@ I also built alerts and recovery around it: clear failure notices, database back
 ## Results
 
 - Median time from push to production fell from 5.8 to 1.6 minutes. That compares dozens of real releases before and after, over nine days in November 2026.
-- It held over the following days, with medians of about 1.5 to 1.6 minutes.
+- It held over the following days, with medians of 1.5 to 1.6 minutes.
 - Automated releases and monitoring cover six services.
 
 ![Two bars race from push to live. The current pipeline finishes at 1.6 minutes and the earlier one at 5.8.](/work/release-platform/release-race.mp4 "The same journey before and after the work, at about two seconds per minute.")

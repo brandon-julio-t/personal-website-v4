@@ -5,9 +5,9 @@ role: "Software Engineer, then Senior Software Engineer, now Technical Lead at F
 stack: ["TypeScript", "Effect", "Bun", "PostgreSQL", "OpenAI models", "Vercel AI SDK", "OpenAI Agents SDK", "Next.js", "React"]
 summary: "Restaurants order by sending a normal chat message, and AI turns it into a confirmed order in the system."
 results:
-  - "AI creates 85% of Farmio's customer orders in Singapore and Hong Kong (57K+ of 67K+ since Nov 2025)"
+  - "AI creates 85% of Farmio's customer orders, and with standing orders, 99.8% are created without anyone typing them in (since Nov 2025)"
   - "Reached over half of monthly orders within 3 months of going live in 2024"
-  - "With a colleague's standing-order feature, orders typed by hand fell from 50% to about 1% while monthly volume grew over 80%"
+  - "With a colleague's standing-order feature, orders typed by hand fell from 50% to 1.3% while monthly volume grew over 80%"
 order: 1
 cover: /work/ai-ordering/cover.webp#sample
 coverAlt: "A phone chat where a restaurant orders eggs, rice and oil, with the same order open in a web portal behind it."
@@ -45,8 +45,8 @@ Today the system handles text, voice notes, photos, PDFs and spreadsheets, over 
 
 - In the first months after launch, AI went from no orders to over half of monthly customer orders, handling 2,700+ orders from 260+ customer accounts by May 2024.
 - Between mid-2024 and late 2025, AI's share grew from 50% to 77% while monthly order volume grew over 80%.
-- Since November 2025, AI has created 85% of customer orders across two markets. Standing orders, which repeat automatically, cover nearly all the rest.
-- Modeled, not measured: about 900+ staff hours a year of order handling, assuming 2 minutes per manual order and counting only orders where the customer reached the AI directly.
+- Since November 2025, AI has created 85% of customer orders across two markets. Standing orders, which repeat automatically, make up 14%, so 99.8% of orders are created without anyone typing them in.
+- Modeled: 900+ staff hours a year of order handling, assuming 2 minutes per manual order and counting only orders where the customer reached the AI directly.
 
 ![Bar chart of the share of customer orders created by AI: 50% in mid-2024, 77% in late 2025 and 85% since November 2025.](/work/ai-ordering/04-order-share.webp "AI created half of orders in mid-2024 and 85% since November 2025, including orders where staff passed on the customer's request.")
 

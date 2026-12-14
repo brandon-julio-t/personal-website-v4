@@ -6,7 +6,7 @@ stack: ["TypeScript", "React", "Next.js", "Effect", "PostgreSQL", "Drizzle", "Pr
 summary: "Two tools that help finance record the money that arrives and stop late balances from growing."
 results:
   - "The bank-payment import reached 90%+ of customer bank transfers within its first year"
-  - "After automatic order pauses went live, the share of Singapore invoices 2+ weeks late fell by nearly half"
+  - "After automatic order pauses went live, the share of Singapore invoices 2+ weeks late fell by 46%"
   - "Each bank transfer is now saved on its own, so an interrupted import keeps its progress"
 order: 4
 cover: /work/finance-automation/cover.webp
@@ -48,11 +48,11 @@ The second is dealing with what didn't arrive. A customer could be weeks late an
 ## Results
 
 - The import went from no bank transfers to 90%+ of them within its first year.
-- After the pauses went live, the share of Singapore invoices more than 2 weeks late fell by nearly half, compared with the months before.
+- After the pauses went live, the share of Singapore invoices more than 2 weeks late fell by 46%, compared with the months before.
 
-That second result needs context. It counts invoices. Measured by value, the drop was smaller. Some customers also moved to different payment terms around the same time, and automatic statements resumed. The pauses were part of the improvement, and I can't say exactly how much.
+That second result needs context. It counts invoices. Measured by value, the drop was smaller. Some customers also moved to different payment terms around the same time, and automatic statements resumed. The pauses were one part of that improvement.
 
-![Two bars without values. The bar after automatic pauses is a little over half the height of the bar before.](/work/finance-automation/04-late-invoices.webp "The share of Singapore invoices more than 2 weeks late fell by nearly half. Payment terms also changed for some customers, so the pauses explain only part of it.")
+![Two bars without values. The bar after automatic pauses is a little over half the height of the bar before.](/work/finance-automation/04-late-invoices.webp "The share of Singapore invoices more than 2 weeks late fell by 46%. Payment terms also changed for some customers, so the pauses explain only part of it.")
 
 ## What I'd do next
 

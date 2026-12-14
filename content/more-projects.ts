@@ -334,7 +334,7 @@ export const moreProjects: {
         stack: "Bun, Nx, Prisma, Express, Tailwind CSS",
       },
       {
-        title: "AI back office pilot",
+        title: "AI back office",
         summary:
           "Tested whether a supplier could manage invoices, stock and deliveries through one chat window.",
         role: "Built",

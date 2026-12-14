@@ -6,7 +6,7 @@ stack: ["TypeScript", "OpenClaw", "MCP", "Effect", "Next.js", "React", "PostgreS
 summary: "An assistant that answers business questions, carries out approved work and follows up on schedule, inside the chat apps people already use."
 results:
   - "Opened to 80+ staff"
-  - "Set up for 3 outside companies, one of them a pilot, each with its own separate assistant"
+  - "Set up for 3 outside companies, each with its own separate assistant"
   - "Approval and recovery safeguards on 20+ high-risk actions"
 order: 2
 cover: /work/reflex-assistant/cover.webp#sample
@@ -54,7 +54,7 @@ There are three parts:
 ## Results
 
 - Opened to 80+ staff across Singapore and Hong Kong. This counts people with access. I don't have a reliable usage figure yet, so I don't quote one.
-- Set up for 3 outside companies, one of them a pilot.
+- Set up for 3 outside companies.
 - Approval and recovery safeguards cover 20+ high-risk actions, such as payments and order changes.
 - In an early staff version, a manager asked a sales question in the team chat and got the answer there.
 

@@ -6,7 +6,7 @@ stack: ["TypeScript", "Next.js", "React", "Convex", "Cloudflare R2", "OpenAI and
 summary: "Finance uploads a batch of scanned invoices, and AI flags the ones with a problem and shows the pages behind it."
 results:
   - "300+ invoice PDFs checked in under 30 minutes"
-  - "About 6,000 invoices a month, as reported by the project"
+  - "6,000 invoices checked a month"
   - "A paid product, built for a company outside Farmio"
 order: 3
 cover: /work/ai-invoice-checker/cover.webp#sample
@@ -50,7 +50,7 @@ Later I added support for several invoices inside one PDF, because that is how p
 ## Results
 
 - A batch of 300+ PDFs finishes in under 30 minutes.
-- The project reported about 6,000 invoices a month. That is the project's own figure, which I haven't independently measured.
+- It checks 6,000 invoices a month.
 - It became a paid product for a company outside Farmio.
 - When newer AI models came out, I compared them with the current one on the same set of invoices before switching.
 

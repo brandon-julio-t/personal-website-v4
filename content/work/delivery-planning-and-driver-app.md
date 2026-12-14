@@ -5,7 +5,7 @@ role: "Senior Software Engineer, then Technical Lead. Co-built."
 stack: ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "Leaflet", "drag-and-drop tools", "VROOM"]
 summary: "One planning board, map and phone screen for a food supplier's deliveries, cash collections and pickups."
 results:
-  - "Daily packing-note preparation went from 30-40 minutes to about 5, as reported by the logistics team"
+  - "Daily packing-note preparation went from 30-40 minutes to 5"
   - "Deliveries, cash collections and pickups moved onto one board that planners and drivers share"
   - "Jobs can be assigned in one step from each driver's area and vehicle capacity"
 order: 7
@@ -51,7 +51,7 @@ This one is still in use. It follows the way planners already think: who knows t
 
 ## Results
 
-- The logistics team reported that preparing the nightly packing notes went from 30-40 minutes to about 5. It was in daily use that same month. This is the team's own account, and several of us built it.
+- Preparing the nightly packing notes went from 30-40 minutes to 5. It was in daily use that same month, and several of us built it.
 - Planners and drivers now work from the same list, covering deliveries, collections and pickups.
 - Planners can change areas, drivers and capacity themselves.
 

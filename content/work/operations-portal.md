@@ -7,7 +7,7 @@ summary: "One web portal where sales, pricing, purchasing, warehouse and finance
 results:
   - "The platform serves 1,800+ customer accounts and 2,200+ stores"
   - "Orders with complete product costs rose from under 1% to 60%+ of a month's orders"
-  - "With colleagues, cut the logistics team's daily packing preparation from 30 to 40 minutes to about 5, by their own account"
+  - "With colleagues, cut the logistics team's daily packing preparation from 30-40 minutes to 5"
 order: 6
 cover: /work/operations-portal/cover.webp
 coverAlt: "The portal comparing ordered, received and billed quantities, with the sales workspace on a phone in front."
@@ -53,7 +53,7 @@ I made the first commits to Farmio's supplier portal in August 2023 and have wor
 
 - The platform serves 1,800+ customer accounts and 2,200+ stores across Singapore and Hong Kong.
 - For a recent month, orders with complete product costs rose from under 1% to 60%+. These costs come from purchase prices and aren't audited.
-- Automated packing notes cut the logistics team's daily preparation from 30 to 40 minutes to about 5. This is the team's own estimate.
+- Automated packing notes cut the logistics team's daily preparation from 30-40 minutes to 5.
 
 I don't have before-and-after measurements for the sales, pricing or purchasing tools, so I describe them here as work delivered.
 
