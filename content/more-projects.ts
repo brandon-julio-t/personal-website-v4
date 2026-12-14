@@ -522,6 +522,7 @@ export const moreProjects: {
     period: "2021 - 2023",
     projects: [
       {
+        slug: "bee-chase",
         title: "Bee-chase",
         summary:
           "Treasure hunt platform for student orientation, with QR codes and location check-ins.",
