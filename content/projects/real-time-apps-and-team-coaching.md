@@ -6,6 +6,7 @@ stack: ["Convex", "Next.js", "TypeScript", "React"]
 summary: "I championed Convex for products that update live, and coached a teammate in building with it."
 results:
   - "Became the base for 3 new products within 3 months"
+  - "SGD 10K+ in modeled engineering time, from live updates the 3 products got built in"
 cover: /work/real-time-apps-and-team-coaching/cover.webp
 coverAlt: "A shopper's checkout on a phone in front of the seller's order list, where the new order is already at the top."
 coverCaption: "Two screens, updated together."
@@ -39,7 +40,7 @@ In August 2025 I made the case for Convex, a backend where live updates are the 
 
 ## Result
 
-Convex became the base for 3 new products within 3 months: the shop, a [customer outreach product](/work/customer-outreach-product) and an [invoice checker](/work/ai-invoice-checker). All three update on screen as the data changes, which each product needed from its first day.
+Convex became the base for 3 new products within 3 months: the shop, a [customer outreach product](/work/customer-outreach-product) and an [invoice checker](/work/ai-invoice-checker). All three update on screen as the data changes, which each product needed from its first day. Getting that built in, with no database to run, is SGD 10K+ in modeled engineering time.
 
 ![Timeline: an online shop on 1 August 2025, a customer outreach product on 15 August and an invoice checker on 22 September.](/work/real-time-apps-and-team-coaching/03-three-products.webp "Three products, started within two months of each other.")
 

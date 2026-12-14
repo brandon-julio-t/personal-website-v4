@@ -5,8 +5,8 @@ role: "Technical Lead at Farmio"
 stack: ["TypeScript", "OpenClaw", "MCP", "Effect", "Next.js", "React", "PostgreSQL", "AWS", "OpenTofu"]
 summary: "An assistant that answers business questions, carries out approved work and follows up on schedule, inside the chat apps people already use."
 results:
-  - "Opened to 80+ staff"
-  - "Set up for 3 outside companies, each with its own separate assistant"
+  - "Opened to 80+ staff and set up for 3 outside companies, each with its own separate assistant"
+  - "SGD 40K+ a year in modeled staff time, from 300+ staff messages a day"
   - "Approval and recovery safeguards on 20+ high-risk actions"
 order: 2
 cover: /work/reflex-assistant/close-up.webp
@@ -55,7 +55,8 @@ There are three parts:
 
 ## Results
 
-- Opened to 80+ staff across Singapore and Hong Kong.
+- Opened to 80+ staff across Singapore and Hong Kong, and handles 300+ staff messages a day.
+- SGD 40K+ a year in modeled staff time: 1 message in 5 finishes a task and saves 4 minutes.
 - Set up for 3 outside companies.
 - Approval and recovery safeguards cover 20+ high-risk actions, such as payments and order changes.
 - In an early staff version, a manager asked a sales question in the team chat and got the answer there.

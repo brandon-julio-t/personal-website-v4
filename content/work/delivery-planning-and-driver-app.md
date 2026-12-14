@@ -5,7 +5,7 @@ role: "Senior Software Engineer, then Technical Lead. Co-built."
 stack: ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "Leaflet", "drag-and-drop tools", "VROOM", "Vehicle routing (VRP)"]
 summary: "One planning board, map and phone screen for a food supplier's deliveries, cash collections and pickups."
 results:
-  - "Daily packing-note preparation went from 30-40 minutes to 5"
+  - "Daily packing-note preparation went from 30-40 minutes to 5: SGD 4K+ a year in modeled time"
   - "Deliveries, cash collections and pickups moved onto one board that planners and drivers share"
   - "Jobs can be assigned in one step from each driver's area and vehicle capacity"
 order: 7
@@ -51,7 +51,7 @@ This one is still in use. It follows the way planners already think: who knows t
 
 ## Results
 
-- Preparing the nightly packing notes went from 30-40 minutes to 5. It was in daily use that same month, and several of us built it.
+- Preparing the nightly packing notes went from 30-40 minutes to 5. It was in daily use that same month, and several of us built it. SGD 4K+ a year in modeled time, at 25 minutes saved each delivery day.
 - Planners and drivers now work from the same list, covering deliveries, collections and pickups.
 - Planners can change areas, drivers and capacity themselves.
 

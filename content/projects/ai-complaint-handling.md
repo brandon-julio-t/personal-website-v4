@@ -6,6 +6,7 @@ stack: ["TypeScript", "AI SDK", "Effect", "Drizzle", "PostgreSQL"]
 summary: "The AI looks for an open case before it creates a new one, so one problem stays in one place."
 results:
   - "Repeat complaint records fell by 51%"
+  - "SGD 10K+ a year in modeled support time, from 2,300+ fewer repeat records"
 cover: /work/ai-complaint-handling/cover.webp
 coverAlt: "A customer asks for news on broken eggs, and the AI answers with the case that is already open."
 ---
@@ -38,7 +39,7 @@ Staff see the customer's message, the AI's answer and the case itself in the sam
 
 ## Result
 
-Repeat records fell by 51% after the change. I kept improving the flow through November.
+Repeat records fell by 51% after the change. That is SGD 10K+ a year in modeled support time, at 10 minutes a record. I kept improving the flow through November.
 
 ## Credit
 

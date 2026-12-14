@@ -25,7 +25,8 @@ export const moreProjects: {
           "Taught the AI to look for an open case before creating a new one, so one problem stays in one place.",
         role: "Built, on earlier work shared with a colleague",
         stack: "TypeScript, AI SDK, PostgreSQL",
-        result: "Repeat complaint records fell by 51%.",
+        result:
+          "Repeat complaint records fell by 51%. SGD 10K+ a year, modeled.",
       },
       {
         slug: "shipment-arrival-tracking",
@@ -92,7 +93,7 @@ export const moreProjects: {
         role: "Built, with finance and operations input",
         stack: "TypeScript, PostgreSQL",
         result:
-          "Orders with complete product costs rose from under 1% to 60%+ in November 2026.",
+          "Orders with complete product costs rose from under 1% to 60%+ in November 2026. SGD 35K+ a year, modeled.",
       },
       {
         slug: "expenses-and-approvals",
@@ -216,7 +217,7 @@ export const moreProjects: {
         role: "Individual contributor",
         stack: "TypeScript, open source",
         result:
-          "{{contributions}} contributions across {{projects}} projects, counting fixes, reports and tests. See my GitHub profile.",
+          "{{contributions}} contributions across {{projects}} projects, counting fixes, reports and tests. SGD 9K+ a year in patch upkeep saved by the OpenClaw fixes, modeled.",
       },
     ],
   },
@@ -255,7 +256,8 @@ export const moreProjects: {
           "Moved WhatsApp ordering off fragile browser automation, then simplified the AI layer behind it.",
         role: "Built, with colleagues contributing to the AI move",
         stack: "Node.js, AI SDK, PostgreSQL",
-        result: "Removed 2,500+ lines of code.",
+        result:
+          "Removed 2,500+ lines of code. SGD 3K+ a year in upkeep, modeled.",
       },
       {
         slug: "order-scheduling-and-reminders",
@@ -416,7 +418,8 @@ export const moreProjects: {
           "Listed what had to change before one Singapore platform could serve a second market, from tax and currency to payments and delivery.",
         role: "Led the technical plan",
         stack: "Architecture, planning",
-        result: "Mapped 10+ areas before the launch.",
+        result:
+          "Mapped 10+ areas before the launch. SGD 5K+ in rework avoided, modeled.",
       },
       {
         slug: "real-time-apps-and-team-coaching",
@@ -425,7 +428,8 @@ export const moreProjects: {
           "Championed Convex for new live-updating products, with examples and coaching for a teammate.",
         role: "Championed",
         stack: "Convex, Next.js, TypeScript",
-        result: "Became the base for 3 new products within 3 months.",
+        result:
+          "Became the base for 3 new products within 3 months. SGD 10K+ in engineering time, modeled.",
       },
     ],
   },
@@ -497,7 +501,8 @@ export const moreProjects: {
           "Found and reproduced a flaw that let supplier logins reach admin areas, then reviewed the fix a colleague wrote.",
         role: "Found and reviewed",
         stack: "Node.js, access control",
-        result: "Closed across 3 portals and 4 sensitive areas.",
+        result:
+          "Closed across 3 portals and 4 sensitive areas. SGD 4K+ at bug-bounty value, modeled.",
       },
       {
         slug: "staff-roles-and-driver-view",

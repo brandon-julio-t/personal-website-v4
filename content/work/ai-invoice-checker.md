@@ -5,9 +5,9 @@ role: "Sole engineer (Senior Software Engineer, then Technical Lead at Farmio)"
 stack: ["TypeScript", "Next.js", "React", "Convex", "Cloudflare R2", "OpenAI and Google models", "Tailwind CSS", "Google Sheets API"]
 summary: "Finance uploads a batch of scanned invoices, and AI flags the ones with a problem and shows the pages behind it."
 results:
-  - "300+ invoice PDFs checked in under 30 minutes"
-  - "6,000 invoices checked a month"
-  - "A paid product, built for a company outside Farmio"
+  - "6,000 invoices checked a month, saving the customer 8 staff-hours a day"
+  - "SGD 25K+ in modeled annual value to the customer, from 2,100+ staff-hours a year"
+  - "A paid product for a company outside Farmio: 300+ invoice PDFs checked in under 30 minutes"
 order: 3
 cover: /work/ai-invoice-checker/close-up.webp
 coverAlt: "Invoisus after checking a batch. Two invoices are marked Has Problem, and the finding for one says the billed quantity is higher than delivered."
@@ -50,7 +50,7 @@ Later I added support for several invoices inside one PDF, because that is how p
 ## Results
 
 - A batch of 300+ PDFs finishes in under 30 minutes.
-- It checks 6,000 invoices a month.
+- It checks 6,000 invoices a month and saves the customer 8 staff-hours a day. Over a year that is SGD 25K+ in modeled value, at clerical pay in their market.
 - It became a paid product for a company outside Farmio.
 - When newer AI models came out, I compared them with the current one on the same set of invoices before switching.
 

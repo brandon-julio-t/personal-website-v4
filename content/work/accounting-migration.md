@@ -1,15 +1,15 @@
 ---
-title: "Moving years of accounting records to Xero, and renumbering 85K+ invoices"
+title: "Moving years of accounting records to Xero, and renumbering 90K+ invoices"
 period: "Apr 2026 to Nov 2026"
 role: "Technical Lead at Farmio"
 stack: ["TypeScript", "PostgreSQL", "Drizzle", "Xero", "Metabase", "PDF generation"]
 summary: "Two one-time projects that gave finance an unbroken invoice sequence and a reconciled set of books in Xero."
 results:
   - "135K+ invoices and credit notes and 58K+ payments posted to Xero and reconciled, after Finance approval"
-  - "85K+ historical invoices renumbered into an audit-ready sequence without interrupting billing"
-  - "Modeled: 1,600+ hours of manual posting replaced, assuming 30 seconds per record"
+  - "90K+ historical invoices renumbered into an audit-ready sequence: SGD 100K+ in modeled one-time finance work, at 2 minutes an invoice"
+  - "SGD 35K+ in modeled one-time work avoided: 1,100+ hours of matching 58K+ payments by hand"
 order: 5
-cover: /work/accounting-migration/close-up.webp
+cover: /work/accounting-migration/close-up-90k.webp
 coverAlt: "A close-up of the portal's invoice list, with numbers running in order from 01181 to 01184."
 ---
 
@@ -48,8 +48,8 @@ Second, years of invoices, credit notes and payments had to be loaded into Xero,
 ## Results
 
 - 135K+ invoices and credit notes and 58K+ payments posted to Xero and reconciled with Farmio's records.
-- 85K+ historical invoices renumbered, with billing running normally across 5 revenue-facing systems.
-- Modeled: 1,600+ hours of manual posting replaced, assuming 30 seconds per record.
+- 90K+ historical invoices renumbered, with billing running normally across 5 revenue-facing systems. Doing it by hand equals a modeled SGD 100K+ of one-time finance work, at 2 minutes to renumber, reissue and refile each invoice.
+- A modeled 1,100+ hours (SGD 35K+) of one-time manual payment matching avoided.
 
 ## What I'd do next
 

@@ -5,8 +5,8 @@ role: "Senior Software Engineer, then Technical Lead at Farmio"
 stack: ["TypeScript", "React", "Next.js", "Effect", "PostgreSQL", "Drizzle", "Prisma"]
 summary: "Two tools that help finance record the money that arrives and stop late balances from growing."
 results:
-  - "The bank-payment import reached 90%+ of customer bank transfers within its first year"
-  - "After automatic order pauses went live, the share of Singapore invoices 2+ weeks late fell by 46%"
+  - "The bank-payment import reached 90%+ of customer bank transfers within its first year: SGD 13K+ in modeled finance time, from 14K+ transfers"
+  - "After automatic order pauses went live, the share of Singapore invoices 2+ weeks late fell by 46%: SGD 35K+ in modeled annual value, from bad debt avoided and credit checks automated"
   - "Each bank transfer is now saved on its own, so an interrupted import keeps its progress"
 order: 4
 cover: /work/finance-automation/close-up.webp
@@ -47,8 +47,8 @@ The second is dealing with what didn't arrive. A customer could be weeks late an
 
 ## Results
 
-- The import went from no bank transfers to 90%+ of them within its first year.
-- After the pauses went live, the share of Singapore invoices more than 2 weeks late fell by 46%, compared with the months before.
+- The import went from no bank transfers to 90%+ of them within its first year. That is SGD 13K+ in modeled finance time, at 2 minutes on each of 14K+ transfers.
+- After the pauses went live, the share of Singapore invoices more than 2 weeks late fell by 46%, compared with the months before. SGD 35K+ in modeled annual value, from bad debt avoided and credit checks automated.
 
 ![Two bars. The bar after automatic pauses is 46% lower than the bar before.](/work/finance-automation/04-late-invoices.webp "The share of Singapore invoices more than 2 weeks late fell by 46%.")
 

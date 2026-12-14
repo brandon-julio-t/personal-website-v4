@@ -7,6 +7,7 @@ summary: "60+ shared React components that replaced an aging interface kit, foll
 results:
   - "60+ components built on shadcn/ui and Tailwind"
   - "Used in two-thirds of supplier portal screens within 14 months"
+  - "SGD 25K+ in modeled engineering time, from an hour saved on each of 600+ screen files"
   - "The old interface kit was fully removed in January 2026"
 order: 8
 cover: /work/component-library-and-interface-quality/close-up.webp
@@ -54,7 +55,7 @@ Much of this later work was written with AI coding agents that I directed and re
 ## Results
 
 - The library grew to 60+ components.
-- Within 14 months, two-thirds of the supplier portal's screens used it.
+- Within 14 months, two-thirds of the supplier portal's screens used it. SGD 25K+ in modeled engineering time, at an hour saved on each of 600+ screen files.
 - The old interface kit is gone from the codebase.
 - In testing, the motion check failed a version of a sidebar with a known stutter on every run and passed the fixed one.
 

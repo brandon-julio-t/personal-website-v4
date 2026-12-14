@@ -6,6 +6,7 @@ stack: ["Node.js", "Express", "Next.js", "NextAuth", "Access control"]
 summary: "I found that a supplier login could open admin areas, reproduced it and reviewed the fix a colleague built."
 results:
   - "Closed across 3 portals and 4 sensitive areas"
+  - "SGD 4K+ at modeled bug-bounty value, the market price of finding one critical flaw"
 cover: /work/closing-an-access-flaw/cover.webp
 coverAlt: "Two cards: a supplier login marked valid, and an admin area marked refused."
 ---
@@ -36,7 +37,7 @@ In October 2023, I noticed that a supplier's login was accepted in places meant 
 
 ## Result
 
-The fix was finished on 30 October 2023 and covered 3 portals and 4 sensitive areas. The same idea, deciding access at the door, is how I built [staff roles](/work/staff-roles-and-driver-view) a few months later.
+The fix was finished on 30 October 2023 and covered 3 portals and 4 sensitive areas. Finding it is worth SGD 4K+ at modeled bug-bounty value, the average price companies pay for a critical report. The same idea, deciding access at the door, is how I built [staff roles](/work/staff-roles-and-driver-view) a few months later.
 
 ## Credit
 

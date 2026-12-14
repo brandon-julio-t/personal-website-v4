@@ -6,6 +6,7 @@ stack: ["TypeScript", "Node.js", "Vercel AI SDK", "PostgreSQL", "WebSocket"]
 summary: "Moved WhatsApp ordering from an automated browser to a direct connection, then simplified the AI layer behind it."
 results:
   - "Removed 2,500+ lines of code in the AI layer rebuild"
+  - "SGD 3K+ a year in modeled upkeep saved, from 80+ engineer-hours"
 cover: /work/whatsapp-connection-rebuild/cover.webp
 coverAlt: "The portal's message inbox: a customer asks for the same order with two more trays of eggs, and the answer confirms the order."
 ---
@@ -38,7 +39,7 @@ The first version reached WhatsApp through an automated web browser. Each messag
 
 ## Result
 
-The rebuild removed 2,500+ lines of code and let each supplier connect its own WhatsApp number. It carried the growth of [AI ordering](/work/ai-ordering) through 2025.
+The rebuild removed 2,500+ lines of code and let each supplier connect its own WhatsApp number. Less code to maintain saves a modeled 80+ engineer-hours (SGD 3K+) a year. It carried the growth of [AI ordering](/work/ai-ordering) through 2025.
 
 ## Credit
 

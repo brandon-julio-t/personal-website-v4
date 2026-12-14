@@ -3,21 +3,22 @@ title: "A faster, safer release platform"
 period: "Jan 2026 to now"
 role: "Technical Lead. Led and built."
 stack: ["AWS", "OpenTofu", "GitHub", "CodeBuild", "CodeDeploy", "TypeScript", "Bun", "Turborepo", "Next.js"]
-summary: "Automated AWS releases with health checks and automatic rollback, with the median time to production cut from 5.8 to 1.6 minutes."
+summary: "Automated AWS releases with health checks and automatic rollback, with the median time to production cut from 9 to 1.6 minutes."
 results:
-  - "Median time from code push to production fell from 5.8 to 1.6 minutes"
+  - "Median time from code push to production fell from 9 to 1.6 minutes"
+  - "SGD 13K+ a year in modeled engineering time, from 2,600+ production releases since August 2026"
   - "Failed releases can roll back automatically to the last healthy version"
   - "Automated releases and monitoring cover 6 services"
 order: 9
-cover: /work/release-platform/cover.webp
-coverAlt: "Two bars comparing median release time: 1.6 minutes now and 5.8 minutes before."
+cover: /work/release-platform/cover-9-to-1-6.webp
+coverAlt: "Two bars comparing median release time: 1.6 minutes now and 9 minutes before."
 ---
 
 ## The problem
 
 Farmio's platform runs ordering, invoicing, stock and deliveries for a food supplier. When a release goes wrong, someone may be unable to take an order or print an invoice.
 
-At the start of 2026, servers were set up partly by hand, and releases depended on people knowing the right steps. A small change took 5.8 minutes to reach users.
+In early 2026, servers were set up partly by hand, and releases depended on people knowing the right steps. A small change took 9 minutes to reach users.
 
 That wait changes how a team behaves. People bundle several fixes into one release, and then it is harder to tell which change caused a problem.
 
@@ -47,11 +48,13 @@ I also built alerts and recovery around it: clear failure notices, database back
 
 ## Results
 
-- Median time from push to production fell from 5.8 to 1.6 minutes. That compares dozens of real releases before and after, over nine days in November 2026.
+- Median time from push to production fell from 9 to 1.6 minutes. That compares 980+ releases from March to August 2026 with the releases of late November 2026.
 - It held over the following days, with medians of 1.5 to 1.6 minutes.
+- 2,600+ production releases since August 2026, with failed ones rolled back automatically.
+- SGD 13K+ a year in modeled engineering time, from shorter waits and recovery that runs itself.
 - Automated releases and monitoring cover six services.
 
-![Two bars race from push to live. The current pipeline finishes at 1.6 minutes and the earlier one at 5.8.](/work/release-platform/release-race.mp4 "The same journey before and after the work.")
+![Two bars race from push to live. The current pipeline finishes at 1.6 minutes and the earlier one at 9.](/work/release-platform/release-race-9-to-1-6.mp4 "The same journey before and after the work.")
 
 A fix reaches people sooner, a bad change is easy to undo, and the fastest releases land in under a minute.
 

@@ -6,8 +6,8 @@ stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "shadcn/ui", "Effect",
 summary: "One web portal where sales, pricing, purchasing, warehouse and finance teams work from the same records."
 results:
   - "The platform serves 1,800+ customer accounts and 2,200+ stores"
-  - "Orders with complete product costs rose from under 1% to 60%+ of a month's orders"
-  - "With colleagues, cut the logistics team's daily packing preparation from 30-40 minutes to 5"
+  - "Orders with complete product costs rose from under 1% to 60%+ of a month's orders: SGD 35K+ a year in modeled manual costing work"
+  - "With colleagues, cut the logistics team's daily packing preparation from 30-40 minutes to 5: SGD 4K+ a year in modeled time"
 order: 6
 cover: /work/operations-portal/close-up.webp
 coverAlt: "An order in the portal, with its products, prices, quantities and total."
@@ -51,9 +51,9 @@ I made the first commits to Farmio's supplier portal in August 2023 and have wor
 
 ## Results
 
-- The platform serves 1,800+ customer accounts and 2,200+ stores across Singapore and Hong Kong.
-- For a recent month, orders with complete product costs rose from under 1% to 60%+.
-- Automated packing notes cut the logistics team's daily preparation from 30-40 minutes to 5.
+- The platform serves 1,800+ customer accounts and 2,200+ stores across Singapore and Hong Kong. I lead its architecture and the decisions behind it across 10 areas: SGD 35K+ in modeled annual architecture capacity, from 190 cross-team decisions a year.
+- For a recent month, orders with complete product costs rose from under 1% to 60%+. That equals SGD 35K+ a year in modeled manual costing work, at 2 minutes an order.
+- Automated packing notes cut the logistics team's daily preparation from 30-40 minutes to 5: SGD 4K+ a year in modeled time.
 
 ## What I'd do next
 

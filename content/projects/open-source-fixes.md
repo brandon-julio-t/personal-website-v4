@@ -7,6 +7,7 @@ summary: "When a tool I rely on breaks, I find the cause and fix it in the proje
 results:
   - "{{contributions}} contributions across {{projects}} projects, including fixes, reports and tests"
   - "Work merged in OpenClaw, Effect, T3 Code, Dependabot, Baileys and others"
+  - "SGD 9K+ a year in modeled patch upkeep saved for Farmio by 8 OpenClaw fixes, and SGD 4K+ by 4 Effect fixes"
 cover: /work/open-source-fixes/cover.webp
 coverAlt: "Merged pull requests by Brandon in Effect, T3 Code and Dependabot on GitHub."
 ---
@@ -45,6 +46,8 @@ I treat a fault in a tool as a fault I can help fix.
 ## Result
 
 The list now has {{contributions}} contributions across {{projects}} projects. Many began as a problem at Farmio and ended as an improvement for everyone who uses the tool.
+
+They pay back at home too. A fix merged upstream is a patch Farmio no longer carries through every upgrade: a modeled SGD 9K+ a year for 8 OpenClaw fixes and SGD 4K+ for 4 Effect fixes.
 
 ![The open-source section of Brandon's GitHub profile, with a table of projects, contributions and their status.](/work/open-source-fixes/03-public-list.webp "Every entry links to its public record. Public page on GitHub.")
 

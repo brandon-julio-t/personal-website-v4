@@ -6,6 +6,7 @@ stack: ["Architecture", "Planning", "TypeScript", "PostgreSQL"]
 summary: "A map of everything that had to change before one Singapore platform could serve a second market."
 results:
   - "Mapped 10+ areas before the launch"
+  - "SGD 5K+ in modeled rework avoided, at 3 days for each late fix"
 cover: /work/hong-kong-launch-planning/cover.webp
 coverAlt: "The supplier portal's order list in Traditional Chinese, with amounts in Hong Kong dollars."
 coverCaption: "The Hong Kong side of the portal today."
@@ -35,7 +36,7 @@ I led the technical plan. I went through the platform and the daily work of each
 
 ## Result
 
-The plan mapped 10+ areas before the launch and gave each team a shared starting point. Engineering began the build from it in November, with translations, separate WhatsApp numbers and local payment details. Farmio Hong Kong took its first customer order in December 2025, on the same platform as Singapore.
+The plan mapped 10+ areas before the launch and gave each team a shared starting point. Finding them early avoided a modeled SGD 5K+ of rework. Engineering began the build from it in November, with translations, separate WhatsApp numbers and local payment details. Farmio Hong Kong took its first customer order in December 2025, on the same platform as Singapore.
 
 ![The portal's language menu with five languages, beside a customer list in Traditional Chinese with credit limits in HKD.](/work/hong-kong-launch-planning/03-portal.webp "Language and currency in the portal today. Real screens, sample data.")
 

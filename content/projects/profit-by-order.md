@@ -6,6 +6,7 @@ stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Every product on an order traces back to the stock it came from and the price we paid for it."
 results:
   - "November orders with complete product costs rose from under 1% to 60%+"
+  - "SGD 35K+ a year in modeled manual costing work, from 2,900+ fully costed orders a month"
 cover: /work/profit-by-order/cover.webp
 coverAlt: "An order's finance page with the sales value, cost and profit of each product."
 ---
@@ -36,7 +37,7 @@ I connected three records that already existed: the order, the batch of stock it
 
 ## Result
 
-In November 2026, orders with complete product costs rose from under 1% to 60%+. Finance can open an order and follow its profit back to a purchase.
+In November 2026, orders with complete product costs rose from under 1% to 60%+. Tracing those costs by hand, at 2 minutes an order, equals SGD 35K+ a year in modeled work. Finance can open an order and follow its profit back to a purchase.
 
 This is one part of the [operations portal](/work/operations-portal), where the same order passes through sales, warehouse and finance.
 

@@ -6,8 +6,9 @@ stack: ["TypeScript", "Effect", "Bun", "PostgreSQL", "OpenAI models", "Vercel AI
 summary: "Restaurants order by sending a normal chat message, and AI turns it into a confirmed order in the system."
 results:
   - "AI creates 85% of Farmio's customer orders, and with standing orders, 99.8% are created without anyone typing them in (since Nov 2025)"
-  - "Reached over half of monthly orders within 3 months of going live in 2024"
+  - "SGD 25K+ a year in modeled staff time: 900+ hours of typing, from 34K+ orders customers sent straight to the AI"
   - "With a colleague's standing-order feature, orders typed by hand fell from 50% to 1.3% while monthly volume grew over 80%"
+  - "Reached over half of monthly orders within 3 months of going live in 2024"
 order: 1
 cover: /work/ai-ordering/close-up.webp
 coverAlt: "The AI confirms an order for Friday 18 December, above the same order in the portal with its products and prices."
@@ -43,10 +44,11 @@ Today the system handles text, voice notes, photos, PDFs and spreadsheets, over 
 
 ## Results
 
-- In the first months after launch, AI went from no orders to over half of monthly customer orders, handling 2,700+ orders from 260+ customer accounts by May 2024.
-- Between mid-2024 and late 2025, AI's share grew from 50% to 77% while monthly order volume grew over 80%.
+- In the first months after launch, AI went from no orders to over half of monthly customer orders, handling 2,700+ orders from 260+ customer accounts by May 2024. That pace equals SGD 8K+ a year in modeled order-entry time.
+- Between mid-2024 and late 2025, AI's share grew from 50% to 77% while monthly order volume grew over 80%. SGD 20K+ in modeled annual staff time.
 - Since November 2025, AI has created 85% of customer orders across two markets. Standing orders, which repeat automatically, make up 14%, so 99.8% of orders are created without anyone typing them in.
-- Modeled: 900+ staff hours a year of order handling, assuming 2 minutes per manual order and counting only orders where the customer reached the AI directly.
+- That saves a modeled 900+ staff hours, or SGD 25K+, a year. It counts 2 minutes of typing on 34K+ orders where the customer reached the AI directly.
+- The AI answers 24/7. Equivalent human cover would need 3.8 full-time schedules, a modeled SGD 150K+ in annual pay.
 
 ![Bar chart of the share of customer orders created by AI: 50% in mid-2024, 77% in late 2025 and 85% since November 2025.](/work/ai-ordering/04-order-share.webp "AI created half of orders in mid-2024 and 85% since November 2025.")
 

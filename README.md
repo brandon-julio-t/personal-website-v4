@@ -52,6 +52,7 @@ Case studies and projects share one format and one address, `/work/<slug>`, so a
    - Add `#demo` to the end of a file's URL to show "Real product, demo data", or `#sample` for "Illustration with sample data".
 4. `draft: true` shows the page in development and Vercel previews only. Remove it to publish.
 5. Write `{{contributions}}` and `{{projects}}` for the open-source totals on the GitHub profile. They refresh daily.
+6. A modeled value must match the [CV](https://github.com/brandon-julio-t/curriculum-vitae) exactly: same figure, the word "modeled", and what it is made of. The formulas are in the comments of `src/cv.latest.tex`. Change the CV first.
 
 ## Open source on the home page
 
