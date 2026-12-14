@@ -9,7 +9,7 @@ import {
 import type { CaseStudy } from "@/lib/work";
 import Image from "next/image";
 import Link from "next/link";
-import { SampleDataLabel } from "./media-frame";
+import { DataLabel } from "./media-frame";
 
 export function CaseStudyCard({
   caseStudy,
@@ -60,7 +60,7 @@ export function CaseStudyCard({
             <li key={result}>{result}</li>
           ))}
         </ul>
-        {cover.isSample && <SampleDataLabel />}
+        {cover.label && <DataLabel>{cover.label}</DataLabel>}
       </CardContent>
     </Card>
   );

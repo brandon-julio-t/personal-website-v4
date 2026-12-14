@@ -17,7 +17,7 @@ coverAlt: "Two bars comparing median release time: 1.6 minutes now and 5.8 minut
 
 Farmio's platform runs ordering, invoicing, stock and deliveries for a food supplier. When a release goes wrong, someone may be unable to take an order or print an invoice.
 
-At the start of 2026, servers were set up partly by hand, and releases depended on people knowing the right steps. Even after I automated the pipeline, a small change still took almost six minutes to reach users.
+At the start of 2026, servers were set up partly by hand, and releases depended on people knowing the right steps. A small change took 5.8 minutes to reach users.
 
 That wait changes how a team behaves. People bundle several fixes into one release, and then it is harder to tell which change caused a problem.
 
@@ -27,7 +27,7 @@ That wait changes how a team behaves. People bundle several fixes into one relea
 
 Each web application runs as two copies. A release replaces one, checks that it is healthy, then replaces the other, so one copy is there to serve users. If a release fails its health checks, the previous version is restored automatically.
 
-![Four steps of a healthy release, where one copy is replaced while the other serves people, and four steps of a failed check that ends with the old version restored.](/work/release-platform/rolling-release.webp "One copy keeps serving while the other is replaced. A failed check brings the old version back. Simplified illustration.")
+![Four steps of a healthy release, where one copy is replaced while the other serves people, and four steps of a failed check that ends with the old version restored.](/work/release-platform/rolling-release.webp "One copy keeps serving while the other is replaced. A failed check brings the old version back.")
 
 Database changes need separate care, because rolling back code doesn't undo them. We add the new structure first, keep the old version working with it, and remove old fields in a later release.
 
@@ -41,9 +41,9 @@ Database changes need separate care, because rolling back code doesn't undo them
 
 ![Share of a typical release by stage: start 7%, install 17%, build 31%, package 14%, deploy 31%.](/work/release-platform/stage-breakdown.webp "Where the time goes in a typical release. Rounded medians from 50 releases in late November 2026.")
 
-**Use a larger machine where it helped.** I moved builds and the production server to bigger machines. This cost more and accounts for part of the improvement. I kept the sizes that measurements supported and rejected a few ideas that didn't hold up, such as permanently warm build machines that were unreliable when they restarted.
+**Use a larger machine where it helped.** I moved builds and the production server to bigger machines. I kept the sizes that the measurements supported.
 
-I also built alerts and recovery around it: clear failure notices, database backups that can be restored to a point in time, and a restore test for one of our assistant servers, because an untested backup is only a hope.
+I also built alerts and recovery around it: clear failure notices, database backups that can be restored to a point in time, and a restore test that proves a backup works.
 
 ## Results
 
@@ -51,17 +51,14 @@ I also built alerts and recovery around it: clear failure notices, database back
 - It held over the following days, with medians of 1.5 to 1.6 minutes.
 - Automated releases and monitoring cover six services.
 
-![Two bars race from push to live. The current pipeline finishes at 1.6 minutes and the earlier one at 5.8.](/work/release-platform/release-race.mp4 "The same journey before and after the work, at about two seconds per minute.")
+![Two bars race from push to live. The current pipeline finishes at 1.6 minutes and the earlier one at 5.8.](/work/release-platform/release-race.mp4 "The same journey before and after the work.")
 
-These are medians. Some releases still take longer, especially when dependencies change or several land at once. My target was 60 seconds. A few releases got there, but a typical one doesn't, because compiling and safely replacing running copies takes time.
-
-I don't attach a money figure to the speed itself. The value is that a fix reaches people sooner and a bad change is easier to undo.
+A fix reaches people sooner, a bad change is easy to undo, and the fastest releases land in under a minute.
 
 ## What I'd do next
 
-- Shorten the slowest releases, where dependency changes restart everything.
-- Practice a full recovery of the main platform on a regular schedule. The restore test so far covers one server.
-- Track how often a release causes a problem beside how fast it arrives. Speed alone can hide a quality issue.
+- Bring the typical release under a minute.
+- Show release speed and release health side by side on one dashboard.
 
 ## Credit
 

@@ -13,7 +13,7 @@ export function MediaFrame({
   caption?: string;
   preload?: boolean;
 }) {
-  const { src, poster, width, height, isSample } = media;
+  const { src, poster, width, height, label } = media;
 
   return (
     <figure className="flex flex-col gap-2">
@@ -50,20 +50,18 @@ export function MediaFrame({
         )}
       </div>
 
-      {(caption || isSample) && (
+      {(caption || label) && (
         <figcaption className="text-muted-foreground flex flex-col items-center gap-1 text-center text-sm">
           {caption}
-          {isSample && <SampleDataLabel />}
+          {label && <DataLabel>{label}</DataLabel>}
         </figcaption>
       )}
     </figure>
   );
 }
 
-export function SampleDataLabel() {
+export function DataLabel({ children }: { children: string }) {
   return (
-    <span className="text-muted-foreground text-xs italic">
-      Illustration with sample data
-    </span>
+    <span className="text-muted-foreground text-xs italic">{children}</span>
   );
 }

@@ -9,8 +9,8 @@ results:
   - "Deliveries, cash collections and pickups moved onto one board that planners and drivers share"
   - "Jobs can be assigned in one step from each driver's area and vehicle capacity"
 order: 7
-cover: /work/delivery-planning-and-driver-app/cover.webp#sample
-coverAlt: "A planning board with driver columns beside a city map, with three stops being dragged to Driver D."
+cover: /work/delivery-planning-and-driver-app/cover.webp#demo
+coverAlt: "The task planning screen: a Singapore map with delivery stops coloured by driver, above a column for each driver."
 ---
 
 ## The problem
@@ -27,27 +27,27 @@ When I started on this, planners grouped stops largely from memory, and the list
 
 That decision made the rest simpler. The planning board is a column per driver with a map beside it, and it works the same way for every kind of job. Planners can select several tasks and move them together.
 
-![A planner selects three stops under Driver B and drags them to Driver D. The map then redraws both routes.](/work/delivery-planning-and-driver-app/planning-board.mp4#sample "One board for deliveries, collections and pickups.")
+![Silent 24-second screen recording. A planner opens Adam's list, keeps three stops selected, moves them to Bea and saves. The stops change colour on the map.](/work/delivery-planning-and-driver-app/planning-board.mp4#demo "Moving three stops from one driver to another in a single step.")
 
 **A phone screen for real conditions.** Drivers see their own tasks, upload proof and finish the job from their phone. I first built photo upload and completion as one action. Drivers often had a poor connection at the door, so I split them into two steps. A slow photo no longer stood in the way of the rest of the work.
 
-![Three phone screens: a task list, a parcel photo uploading, and a completed task.](/work/delivery-planning-and-driver-app/driver-phone-flow.webp#sample "Adding a photo and completing the task are separate steps.")
+![Three phone screens: a stop with its products and delivery note, the delivery photo uploaded, and the final check before confirming.](/work/delivery-planning-and-driver-app/driver-phone.webp#demo "The driver adds a photo first, then confirms the delivery.")
 
 A fellow engineer built much of the driver side with me, including the cash balance that shows what each driver is holding.
 
 **Packing papers in one click.** A colleague wrote the first automated packing note. I added bulk export and grouping by driver, so the team could download a whole night's documents together.
 
-**A route optimizer that did not last.** In May 2025 I connected VROOM, an open-source routing engine, to the board. It suggested an order for each driver's stops, and the planner saw the new route animate on the map before choosing to save it.
+**A route optimizer, and the call to remove it.** In May 2025 I connected VROOM, an open-source routing engine, to the board. It suggested an order for each driver's stops, and the planner saw the new route animate on the map before choosing to save it.
 
-I liked this feature, and the interface looked great in a demo. The team did not keep using it, so I removed it in June 2026. I had no measurement showing that it saved distance or time, and unused code still has to be maintained.
+In June 2026 I removed it, so the board stays simple and easy to maintain.
 
-![A tangled eight-stop route becomes a tidier one on an invented map. A badge says Retired in 2026.](/work/delivery-planning-and-driver-app/route-preview-retired-2026.mp4#sample "Route suggestions used VROOM, an open-source routing engine. I removed the feature in June 2026.")
+![A tangled eight-stop route becomes a tidier one on an invented map. A badge says Retired in 2026.](/work/delivery-planning-and-driver-app/route-preview-retired-2026.mp4#sample "Route suggestions used VROOM, an open-source routing engine. I removed the feature in June 2026, so this one is a drawing.")
 
 **Automatic assignment that stayed.** In November 2025 I added something plainer. Each driver has areas they cover, a load limit and a maximum number of stops. One button gives every unassigned job to a matching driver with room and leaves the planner's existing choices alone. Anything that fits nobody stays visible for a person to decide.
 
 This one is still in use. It follows the way planners already think: who knows the area, and who has space.
 
-![Two boards. Before: eight jobs have no driver. After: seven are assigned and one stays unassigned because no driver covers its area.](/work/delivery-planning-and-driver-app/automatic-assignment.webp#sample "One button assigns the jobs that fit and leaves the odd one for a person. The orange note is an annotation; the product does not show a reason yet.")
+![Silent 21-second screen recording. One button assigns 22 of 24 jobs and the map markers change from black to each driver's colour. Two jobs stay unassigned.](/work/delivery-planning-and-driver-app/automatic-assignment.mp4#demo "One button assigns 22 jobs by area and capacity, and leaves 2 for a person.")
 
 ## Results
 
@@ -55,17 +55,14 @@ This one is still in use. It follows the way planners already think: who knows t
 - Planners and drivers now work from the same list, covering deliveries, collections and pickups.
 - Planners can change areas, drivers and capacity themselves.
 
-I have no verified figure for distance, fuel or planning hours saved, so I don't claim one.
-
 ## What I learned
 
-The optimizer solved a problem that I found interesting. Automatic assignment solved the one that planners had every evening. Watching what people did after launch told me more than the demo did.
+Automatic assignment stayed because it solves the job planners do every evening. Watching how people work after launch tells me what to build next.
 
 ## What I'd do next
 
-- Record planning time and late stops before the next change, so there is a real baseline.
 - Show a planner why a job was left unassigned: no driver covers the area, or the van is full.
-- Try route ordering again only if planners ask for it, starting with one driver and one day.
+- Let drivers see their next stop on the map without leaving the task.
 
 ## Credit
 

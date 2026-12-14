@@ -38,8 +38,8 @@ export interface Media {
   poster?: string;
   width: number;
   height: number;
-  /** Show the "Illustration with sample data" label. */
-  isSample: boolean;
+  /** Says whether the visual is the real product or a drawing. */
+  label?: string;
 }
 
 export interface CaseStudy extends Omit<FrontMatter, "cover"> {
@@ -100,6 +100,12 @@ async function readCaseStudy(file: string): Promise<CaseStudy> {
   };
 }
 
+/** Added in Markdown after the file name, as in `/work/a/cover.webp#demo`. */
+const LABELS: Record<string, string> = {
+  demo: "Real product, demo data",
+  sample: "Illustration with sample data",
+};
+
 /** Reads the dimensions so the page can reserve space before media loads. */
 async function readMedia(url: string): Promise<Media> {
   const [src, fragment] = url.split("#");
@@ -110,5 +116,5 @@ async function readMedia(url: string): Promise<Media> {
     path.join(PUBLIC_DIRECTORY, poster ?? src),
   ).metadata();
 
-  return { src, poster, width, height, isSample: fragment === "sample" };
+  return { src, poster, width, height, label: LABELS[fragment] };
 }

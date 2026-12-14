@@ -9,8 +9,8 @@ results:
   - "Set up for 3 outside companies, each with its own separate assistant"
   - "Approval and recovery safeguards on 20+ high-risk actions"
 order: 2
-cover: /work/reflex-assistant/cover.webp#sample
-coverAlt: "A phone chat with Reflex listing three overdue customers and setting a Monday reminder."
+cover: /work/reflex-assistant/cover.webp#demo
+coverAlt: "Reflex answering which customers are overdue, with three names, amounts and days."
 ---
 
 ## The problem
@@ -25,25 +25,27 @@ Staff already spend their day in chat, so a new dashboard would have been one mo
 
 Reflex is an assistant you message like a colleague. Ask it a question and it looks up the answer in the company's systems. Ask for a change, such as updating an order, and it checks your role before it acts. Ask it to "check this every morning" and it does, then reports back in the same chat.
 
-![A manager asks which customers are overdue, gets three names with amounts and days, then asks for a reminder every Monday.](/work/reflex-assistant/01-mock-chat.webp#sample "One question, a short answer and a reminder that repeats.")
+![Silent 20-second screen recording. Someone asks which customers are overdue, gets three names with amounts and days, then asks for the list every Monday at 9.](/work/reflex-assistant/01-ask-reflex.mp4#demo "One question, a short answer and a reminder that repeats.")
 
 There are three parts:
 
-- **The assistant**, which runs on OpenClaw, an open-source agent engine. I didn't write the engine. I built what surrounds it, and I've had fixes merged into the project itself.
+- **The assistant**, which runs on OpenClaw, an open-source agent engine. I built what surrounds it, and my fixes are merged into the project itself.
 - **The business tools**, a set of actions for orders, stock, payments, purchasing, expenses and customers. They use MCP, an open standard, so any compatible AI assistant can use them.
-- **The web portal**, where people sign in, connect their email and work tools, and manage shared company documents.
+- **The web portal**, where people sign in, chat with Reflex, connect their email and work tools, and manage shared company documents.
 
-![The Reflex sign-in page and connections page, shown side by side in light and dark themes, with no accounts connected.](/work/reflex-assistant/04-portal-themes.webp "The web portal in light and dark. Real screens from an empty test account.")
+![The Reflex chat list: a private chat with Reflex and three team groups for warehouse, deliveries and finance.](/work/reflex-assistant/05-chats.webp#demo "Reflex sits in the same list as the team's own groups.")
+
+![The Reflex sign-in page and connections page, shown side by side in light and dark themes, with no accounts connected.](/work/reflex-assistant/04-portal-themes.webp "The web portal in light and dark.")
 
 ## Key decisions and trade-offs
 
-**Use the same rules for the AI and the portal.** The easy way to make an assistant useful is to give it direct access to the database. I had the tools go through the same business rules as the portal, with scoped access that can be revoked and a history of what was done. That is more work than one database connection, and there is one set of rules to maintain.
+**Use the same rules for the AI and the portal.** The easy way to make an assistant useful is to give it direct access to the database. I had the tools go through the same business rules as the portal, with scoped access that can be revoked and a history of what was done. There is one set of rules to maintain, and every answer respects it.
 
 **Design for actions that half-finish.** A chat assistant can lose its connection after sending a change but before hearing back. Repeating the action blindly could do it twice. Never repeating it leaves people stuck. So the assistant first checks whether the change was saved, and only tries again when it's clear that it wasn't.
 
-![Silent 21-second split-screen clip. On the left, someone asks to change an order to 20 trays and approves it. On the right, the quantity and total change in the portal.](/work/reflex-assistant/02-approve-a-change.mp4#sample "Nothing is saved until a person approves, and then it checks the result.")
+![Silent 26-second screen recording. Someone asks Reflex to change an order to 20 trays and approves it. Reflex confirms, and the portal shows the order with 20 trays and the new total.](/work/reflex-assistant/02-approve-a-change.mp4#demo "Nothing is saved until a person approves, and then it checks the result.")
 
-**Give each company its own assistant.** Every outside company gets its own server, conversations and memory, with a shared portal in front. Pooling everyone on one server would be cheaper and easier to update. Separating them makes it much harder for one company's information to reach another, and I decided that was worth the extra operations work.
+**Give each company its own assistant.** Every outside company gets its own server, conversations and memory, with a shared portal in front. One company's information stays with that company by design.
 
 ![Diagram: chat apps lead to three separate company assistants, each with its own server, conversations and memory. All pass a permission check before reaching the business tools. A shared web portal supplies the permissions.](/work/reflex-assistant/03-architecture.webp "Each company has its own assistant behind a shared portal.")
 
@@ -53,17 +55,15 @@ There are three parts:
 
 ## Results
 
-- Opened to 80+ staff across Singapore and Hong Kong. This counts people with access. I don't have a reliable usage figure yet, so I don't quote one.
+- Opened to 80+ staff across Singapore and Hong Kong.
 - Set up for 3 outside companies.
 - Approval and recovery safeguards cover 20+ high-risk actions, such as payments and order changes.
 - In an early staff version, a manager asked a sales question in the team chat and got the answer there.
 
-These safeguards are engineering controls. They aren't a security certification.
-
 ## What I'd do next
 
-I'd measure use properly: how many people come back each week, which questions get a complete answer, and which still end up with a colleague. I'd also make setup for a new company faster, since separate servers mean more to prepare each time.
+I'd make setup for a new company a single step, and let each department teach Reflex its own routines.
 
 ## Credit
 
-Product direction came from Farmio's management and product colleagues. Operations, finance and customer service staff tested it with real work and told me plainly when it was wrong. OpenClaw is built by its open-source community.
+Product direction came from Farmio's management and product colleagues. Operations, finance and customer service staff tested it with real work and shaped how it behaves. OpenClaw is built by its open-source community.

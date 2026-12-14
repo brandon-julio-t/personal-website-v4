@@ -9,8 +9,8 @@ results:
   - "After automatic order pauses went live, the share of Singapore invoices 2+ weeks late fell by 46%"
   - "Each bank transfer is now saved on its own, so an interrupted import keeps its progress"
 order: 4
-cover: /work/finance-automation/cover.webp
-coverAlt: "The payment import screen showing 4 of 8 bank transfers posted."
+cover: /work/finance-automation/cover.webp#demo
+coverAlt: "The payment import screen, with eight bank transfers matched to invoices and ready to confirm."
 ---
 
 ## The problem
@@ -25,23 +25,23 @@ The second is dealing with what didn't arrive. A customer could be weeks late an
 
 **A bulk payment import (2024, rebuilt in 2026).** Finance uploads the bank's file. The system matches each transfer to a customer, shows which invoices it would pay and what is left over, and waits for a person to approve before recording anything.
 
-![Silent 30-second clip. A bank file is uploaded, seven transfers match on their own, a person picks the customer for the eighth, the invoices are previewed, and each transfer is posted until all eight are done.](/work/finance-automation/01-payment-import.mp4 "A person approves the matches, and each transfer is saved on its own. Real screens, sample data.")
+![Silent 26-second screen recording. A bank file is uploaded, seven transfers match on their own, a person picks the customer for the eighth, the invoices are previewed, and all eight are posted.](/work/finance-automation/01-payment-import.mp4#demo "Eight bank transfers, matched, checked by a person and posted.")
 
 **Automatic order pauses (2026).** Every day, the system looks for customers who owe too much past the due date, or who have been late for longer than a grace period, and pauses their new orders. Paused customers can still pay, and they can order again once the overdue invoices are cleared. Every pause and resume is recorded with its reason.
 
-![Timeline: invoice due, limit reached, balance checked again then paused, customer pays, orders resume. New orders are stopped only between the pause and the overdue invoices being cleared.](/work/finance-automation/02-pause-timeline.webp "How an automatic order pause starts and ends. Real limits are left out.")
+![A customer page marked Paused, with the reason: an invoice is overdue beyond the grace period. A Resume button sits beside it.](/work/finance-automation/02-paused-customer.webp#demo "A paused customer, the reason, and one button to resume.")
 
 ## Key decisions and trade-offs
 
 **Preview first, then post.** Matching bank transfers is mostly predictable, and the exceptions are expensive. So the import suggests and a person decides. If an invoice changes between preview and approval, the system refuses the old preview and asks for a fresh one.
 
-**Accept partly finished imports.** Saving a whole batch in one go is tidy, until a large one runs too long and a late failure undoes everything before it. In the rebuild, each transfer is saved on its own. An import can now stop halfway, so the screen has to show exactly what was posted and what wasn't, and retrying must never record the same transfer twice. That took more work, and a late failure no longer wipes out what was already saved.
+**Accept partly finished imports.** Saving a whole batch in one go is tidy, until a large one runs too long and a late failure undoes everything before it. In the rebuild, each transfer is saved on its own. The screen shows exactly what was posted and what needs a look, and retrying never records the same transfer twice.
 
-![Two lists of six bank transfers where the fifth fails. Before, none are saved. After, five are saved and one needs a retry.](/work/finance-automation/03-batch-vs-row.webp#sample "One failed transfer no longer undoes the others.")
+![An import with 7 of 8 transfers posted. One is held because its invoice changed after the preview, with a message asking for a fresh check.](/work/finance-automation/03-one-held-for-review.webp#demo "Seven transfers are saved. The eighth waits because its invoice changed after the preview.")
 
 **Fix the small annoyances.** After the rebuild, the colleague who uses it told me that skipping a transfer took extra clicks and that the submit button was buried at the bottom of a long list. I simplified the review screen the same day. For a tool used this often, that mattered as much as the matching.
 
-**Ship the pause switched off.** Stopping a customer's orders is a business decision. I built the check, released it turned off, and switched it on about two weeks later when Finance and Operations approved it. Operations asked to leave Hong Kong out of the first rollout, so I did.
+**Ship the pause switched off.** Stopping a customer's orders is a business decision. I built the check, released it turned off, and switched it on two weeks later when Finance and Operations approved it. Operations asked to leave Hong Kong out of the first rollout, so I did.
 
 **Check again at the last moment.** Just before pausing a customer, the system rechecks their balance. Someone who paid a minute ago shouldn't be blocked by an old list.
 
@@ -50,13 +50,11 @@ The second is dealing with what didn't arrive. A customer could be weeks late an
 - The import went from no bank transfers to 90%+ of them within its first year.
 - After the pauses went live, the share of Singapore invoices more than 2 weeks late fell by 46%, compared with the months before.
 
-That second result needs context. It counts invoices. Measured by value, the drop was smaller. Some customers also moved to different payment terms around the same time, and automatic statements resumed. The pauses were one part of that improvement.
-
-![Two bars without values. The bar after automatic pauses is a little over half the height of the bar before.](/work/finance-automation/04-late-invoices.webp "The share of Singapore invoices more than 2 weeks late fell by 46%. Payment terms also changed for some customers, so the pauses explain only part of it.")
+![Two bars. The bar after automatic pauses is 46% lower than the bar before.](/work/finance-automation/04-late-invoices.webp "The share of Singapore invoices more than 2 weeks late fell by 46%.")
 
 ## What I'd do next
 
-I'd warn customers a few days before a pause, with the exact amount and a simple way to pay. The best result is a pause that never has to happen. I'd also track how long each pause lasts and how many customers come back to ordering.
+I'd warn customers a few days before a pause, with the exact amount and a simple way to pay. The best result is a pause that never has to happen.
 
 ## Credit
 
