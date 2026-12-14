@@ -1,15 +1,15 @@
 "use client";
 
 import { Markdown } from "@/components/markdown";
-import type { CaseStudy } from "@/lib/work";
+import type { WorkPage } from "@/lib/work";
 import { useMemo } from "react";
 import type { Components } from "react-markdown";
 import { MediaFrame } from "./media-frame";
 
-export function CaseStudyBody({
+export function WorkPageBody({
   content,
   media,
-}: Pick<CaseStudy, "content" | "media">) {
+}: Pick<WorkPage, "content" | "media">) {
   const components = useMemo<Components>(
     () => ({
       p: ({ node, children }) => {

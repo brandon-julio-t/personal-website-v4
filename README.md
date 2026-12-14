@@ -33,15 +33,21 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
 
-## Add a case study
+## Add a case study or project page
 
 This repository is public, so commit only content that is ready for anyone to read.
 
-1. Copy an existing file in `content/work/` to `content/work/<slug>.md` and fill in the front matter. Every field is required except `draft` and `order`, which sets the position on `/work`.
-2. Put images and videos in `public/work/<slug>/` and reference them as `/work/<slug>/<file>`.
+Case studies and projects share one format and one address, `/work/<slug>`, so a slug must be unique across both folders.
+
+| Page       | File                         | Shown on `/work` as         |
+| ---------- | ---------------------------- | --------------------------- |
+| Case study | `content/work/<slug>.md`     | A large card                |
+| Project    | `content/projects/<slug>.md` | A row under "More Projects" |
+
+1. Copy an existing file in the same folder and fill in the front matter. `results` is required for case studies and optional for projects. `coverCaption` and `draft` are always optional, and `order` sets the position of a case study.
+2. For a project, add a row with the same `slug` to `content/more-projects.ts`, which also sets the order. A row without a `slug` is shown without a link.
+3. Put images and videos in `public/work/<slug>/` and reference them as `/work/<slug>/<file>`.
    - Image or video: `![Alt text](/work/<slug>/orders.webp "Optional caption")`, on its own line.
    - Each `name.mp4` needs a poster beside it called `name.webp`, with the same proportions.
-   - Add `#sample` to the end of a file's URL to show "Illustration with sample data".
-3. `draft: true` shows the page in development and Vercel previews only. Remove it to publish.
-
-Projects without a case study are listed in `content/more-projects.ts`.
+   - Add `#demo` to the end of a file's URL to show "Real product, demo data", or `#sample` for "Illustration with sample data".
+4. `draft: true` shows the page in development and Vercel previews only. Remove it to publish.

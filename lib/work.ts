@@ -3,7 +3,9 @@ import path from "node:path";
 import sharp from "sharp";
 import { parse } from "yaml";
 
-const CONTENT_DIRECTORY = path.join(process.cwd(), "content/work");
+/** Folders in `content/`. */
+const CASE_STUDIES = "work";
+const PROJECTS = "projects";
 const PUBLIC_DIRECTORY = path.join(process.cwd(), "public");
 
 const REQUIRED_FIELDS = [
@@ -12,7 +14,6 @@ const REQUIRED_FIELDS = [
   "role",
   "stack",
   "summary",
-  "results",
   "cover",
   "coverAlt",
 ] as const;
@@ -23,9 +24,11 @@ interface FrontMatter {
   role: string;
   stack: string[];
   summary: string;
-  results: string[];
+  /** Required for case studies. */
+  results?: string[];
   cover: string;
   coverAlt: string;
+  coverCaption?: string;
   /** Lower numbers come first. */
   order?: number;
   /** Drafts show in development and previews, never in production. */
@@ -42,43 +45,68 @@ export interface Media {
   label?: string;
 }
 
-export interface CaseStudy extends Omit<FrontMatter, "cover"> {
+export interface WorkPage extends Omit<FrontMatter, "cover" | "results"> {
   slug: string;
+  results: string[];
   cover: Media;
   content: string;
   /** Keyed by the URL as written in the Markdown. */
   media: Record<string, Media>;
 }
 
-export async function getCaseStudies(): Promise<CaseStudy[]> {
-  const files = (await readdir(CONTENT_DIRECTORY)).filter((file) =>
-    file.endsWith(".md"),
+/** The featured work, in order. */
+export async function getCaseStudies(): Promise<WorkPage[]> {
+  const caseStudies = await readPages(CASE_STUDIES);
+
+  return caseStudies.sort(
+    (a, b) =>
+      (a.order ?? Infinity) - (b.order ?? Infinity) ||
+      a.title.localeCompare(b.title),
   );
-  const caseStudies = await Promise.all(files.map(readCaseStudy));
-
-  return caseStudies
-    .filter(({ draft }) => !draft || process.env.VERCEL_ENV !== "production")
-    .sort(
-      (a, b) =>
-        (a.order ?? Infinity) - (b.order ?? Infinity) ||
-        a.title.localeCompare(b.title),
-    );
 }
 
-export async function getCaseStudy(slug: string) {
-  return (await getCaseStudies()).find((caseStudy) => caseStudy.slug === slug);
+/** Pages behind the list in `content/more-projects.ts`, which sets the order. */
+export function getProjects(): Promise<WorkPage[]> {
+  return readPages(PROJECTS);
 }
 
-async function readCaseStudy(file: string): Promise<CaseStudy> {
-  const source = await readFile(path.join(CONTENT_DIRECTORY, file), "utf8");
+/** Case studies and projects share `/work/[slug]`. */
+export async function getWorkPage(slug: string) {
+  const pages = await Promise.all([
+    readPages(CASE_STUDIES, slug),
+    readPages(PROJECTS, slug),
+  ]);
+
+  return pages.flat().at(0);
+}
+
+async function readPages(folder: string, slug?: string) {
+  const files = (
+    await readdir(path.join(process.cwd(), "content", folder))
+  ).filter((file) => (slug ? file === `${slug}.md` : file.endsWith(".md")));
+  const pages = await Promise.all(files.map((file) => readPage(folder, file)));
+
+  return pages.filter(
+    ({ draft }) => !draft || process.env.VERCEL_ENV !== "production",
+  );
+}
+
+async function readPage(folder: string, file: string): Promise<WorkPage> {
+  const source = await readFile(
+    path.join(process.cwd(), "content", folder, file),
+    "utf8",
+  );
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
-  if (!match) throw new Error(`content/work/${file} has no front matter`);
+  if (!match) throw new Error(`content/${folder}/${file} has no front matter`);
 
   const frontMatter = parse(match[1]) as FrontMatter;
   for (const field of REQUIRED_FIELDS) {
     if (!frontMatter[field]) {
-      throw new Error(`content/work/${file} is missing "${field}"`);
+      throw new Error(`content/${folder}/${file} is missing "${field}"`);
     }
+  }
+  if (folder === CASE_STUDIES && !frontMatter.results) {
+    throw new Error(`content/${folder}/${file} is missing "results"`);
   }
 
   const content = match[2];
@@ -89,6 +117,7 @@ async function readCaseStudy(file: string): Promise<CaseStudy> {
 
   return {
     ...frontMatter,
+    results: frontMatter.results ?? [],
     slug: path.basename(file, ".md"),
     cover: await readMedia(frontMatter.cover),
     content,

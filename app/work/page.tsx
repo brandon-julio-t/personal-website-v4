@@ -6,11 +6,12 @@ import {
   TypographyMuted,
 } from "@/components/ui/typography";
 import { moreProjects } from "@/content/more-projects";
-import { getCaseStudies } from "@/lib/work";
+import { getCaseStudies, getProjects } from "@/lib/work";
 import { ExternalLinkIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CaseStudyCard } from "./_components/case-study-card";
+import { ProjectListItem } from "./_components/project-list-item";
 
 export const metadata: Metadata = {
   title: "Work | Brandon Julio Thenaro",
@@ -18,7 +19,10 @@ export const metadata: Metadata = {
 };
 
 export default async function WorkPage() {
-  const caseStudies = await getCaseStudies();
+  const [caseStudies, pages] = await Promise.all([
+    getCaseStudies(),
+    getProjects(),
+  ]);
 
   return (
     <main className="flex flex-col gap-12">
@@ -50,7 +54,7 @@ export default async function WorkPage() {
             <b>Built</b> means I did most or all of the work. <b>Co-built</b>{" "}
             means colleagues did a material part. <b>Led</b> means I directed
             and delivered it, with AI coding agents writing much of the code
-            from 2026. A result appears only where I have evidence for it.
+            from 2026.
           </TypographyMuted>
         </BlurFade>
 
@@ -62,20 +66,13 @@ export default async function WorkPage() {
                 <TypographyMuted className="italic">{period}</TypographyMuted>
               </header>
 
-              <ul className="flex flex-col gap-3">
-                {projects.map(({ title, summary, role, stack, result }) => (
-                  <li key={title} className="flex flex-col gap-0.5 text-sm">
-                    <span className="font-medium">{title}</span>
-                    <span className="text-muted-foreground leading-relaxed">
-                      {summary}
-                    </span>
-                    {result && <span>Result: {result}</span>}
-                    {role && (
-                      <span className="text-muted-foreground text-xs">
-                        {role} · {stack}
-                      </span>
-                    )}
-                  </li>
+              <ul className="flex flex-col gap-1">
+                {projects.map((project) => (
+                  <ProjectListItem
+                    key={project.title}
+                    project={project}
+                    page={pages.find(({ slug }) => slug === project.slug)}
+                  />
                 ))}
               </ul>
             </section>

@@ -1,15 +1,15 @@
+import OrderAI1 from "@/public/work/ai-ordering/01-message-to-order.webp";
+import OrderAI2 from "@/public/work/ai-ordering/02-order-from-chat.webp";
+import Kokopilot2 from "@/public/work/data-assistant/answer-with-table.webp";
+import Kokopilot1 from "@/public/work/data-assistant/kokopilot-in-the-portal.webp";
+import RouteOptimization2 from "@/public/work/delivery-planning-and-driver-app/automatic-assignment.webp";
+import RouteOptimization1 from "@/public/work/delivery-planning-and-driver-app/cover.webp";
+import RouteOptimization3 from "@/public/work/delivery-planning-and-driver-app/planning-board.webp";
 import GiveApp1 from "./images/give-app-1.webp";
 import GiveApp2 from "./images/give-app-2.webp";
 import GiveApp3 from "./images/give-app-3.webp";
 import GiveApp4 from "./images/give-app-4.webp";
 import InventoryForecast1 from "./images/inventory-forecast-1.webp";
-import Kokopilot1 from "./images/kokopilot-1.webp";
-import Kokopilot2 from "./images/kokopilot-2.webp";
-import OrderAI1 from "./images/order-ai-1.webp";
-import OrderAI2 from "./images/order-ai-2.webp";
-import RouteOptimization1 from "./images/route-optimization-1.webp";
-import RouteOptimization2 from "./images/route-optimization-2.webp";
-import RouteOptimization3 from "./images/route-optimization-3.webp";
 
 export const workExperiences = [
   {

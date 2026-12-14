@@ -6,7 +6,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import type { CaseStudy } from "@/lib/work";
+import type { WorkPage } from "@/lib/work";
 import Image from "next/image";
 import Link from "next/link";
 import { DataLabel } from "./media-frame";
@@ -15,7 +15,7 @@ export function CaseStudyCard({
   caseStudy,
   preload,
 }: {
-  caseStudy: CaseStudy;
+  caseStudy: WorkPage;
   preload: boolean;
 }) {
   const { slug, draft, title, period, role, summary, results, cover } =

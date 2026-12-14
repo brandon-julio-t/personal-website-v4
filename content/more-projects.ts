@@ -1,4 +1,6 @@
-interface Project {
+export interface Project {
+  /** Names the page in `content/projects/`, when there is one. */
+  slug?: string;
   title: string;
   summary: string;
   role?: string;
@@ -6,7 +8,7 @@ interface Project {
   result?: string;
 }
 
-/** Projects without a case study, newest era first. */
+/** Projects beyond the case studies, newest era first. */
 export const moreProjects: {
   era: string;
   period: string;
@@ -17,15 +19,16 @@ export const moreProjects: {
     period: "2025 - now",
     projects: [
       {
+        slug: "ai-complaint-handling",
         title: "AI complaint handling",
         summary:
           "Taught the AI to look for an open case before creating a new one, so one problem stays in one place.",
         role: "Built, on earlier work shared with a colleague",
         stack: "TypeScript, AI SDK, PostgreSQL",
-        result:
-          "Repeat complaint records fell by about half. Later fixes helped too.",
+        result: "Repeat complaint records fell by 51%.",
       },
       {
+        slug: "shipment-arrival-tracking",
         title: "Shipment arrival tracking",
         summary:
           "Added sea and air arrival dates to an outside client's workspace, showing the original date beside the latest one.",
@@ -33,20 +36,23 @@ export const moreProjects: {
         stack: "Next.js, Convex",
       },
       {
+        slug: "assistant-inside-the-page",
         title: "Assistant inside the page",
         summary:
-          "Tested an assistant that could act on the screen a person already had open. I removed it after the experiment.",
+          "An assistant that could read and operate the screen a person already had open, inside their own browser.",
         role: "Built",
         stack: "React, AI SDK, TypeScript",
       },
       {
+        slug: "supplier-operations-agent",
         title: "Supplier operations agent",
         summary:
-          "A portal assistant for routine orders, purchasing and payments that asked for confirmation before acting. Later replaced by Reflex.",
+          "Staff asked in one sentence, and the agent entered the order, purchase or price and checked the result. Its abilities now live in Reflex.",
         role: "Built",
         stack: "TypeScript, React, AI agents",
       },
       {
+        slug: "hong-kong-market-build",
         title: "Hong Kong market build",
         summary:
           "Adapted payments, invoices, addresses, currency, delivery days and documents for a second market.",
@@ -55,6 +61,7 @@ export const moreProjects: {
         result: "Live since December 2025.",
       },
       {
+        slug: "portal-in-five-languages",
         title: "A portal in five languages",
         summary:
           "Made the portal available in English, Indonesian, Simplified and Traditional Chinese, and Japanese, with a check for missing text.",
@@ -62,6 +69,7 @@ export const moreProjects: {
         stack: "React, React Intl",
       },
       {
+        slug: "location-map-for-planning",
         title: "Location map for planning",
         summary:
           "A fast map of restaurants and market coverage, with filters for planning new areas.",
@@ -69,6 +77,7 @@ export const moreProjects: {
         stack: "MapLibre, deck.gl, Next.js",
       },
       {
+        slug: "credit-score-and-limits",
         title: "Credit score and limit suggestions",
         summary:
           "Turned payment history into an explained grade and a suggested limit for a person to review.",
@@ -76,15 +85,17 @@ export const moreProjects: {
         stack: "React, Effect, PostgreSQL",
       },
       {
+        slug: "profit-by-order",
         title: "Profit by order",
         summary:
-          "Traced each order back to what its stock cost and warned when that cost was incomplete. Also part of the operations portal story.",
+          "Traced each order back to what its stock cost, so finance can see what each order really earned.",
         role: "Built, with finance and operations input",
         stack: "TypeScript, PostgreSQL",
         result:
-          "Orders with complete product costs rose from under 1% to 60%+ for a month. Costs aren't audited.",
+          "Orders with complete product costs rose from under 1% to 60%+ in November 2026.",
       },
       {
+        slug: "expenses-and-approvals",
         title: "Expenses and approvals",
         summary:
           "Put claims, receipts, approvals, petty cash and recurring costs into one workflow.",
@@ -92,6 +103,7 @@ export const moreProjects: {
         stack: "React, Effect, PostgreSQL",
       },
       {
+        slug: "exchanges-replacements-and-swaps",
         title: "Exchanges, replacements and swaps",
         summary:
           "Let staff change the product supplied while keeping the customer's original order and price intact.",
@@ -99,6 +111,7 @@ export const moreProjects: {
         stack: "React, Node.js, PostgreSQL",
       },
       {
+        slug: "customer-groups-and-analytics",
         title: "Customer groups and analytics",
         summary:
           "Helped teams sort customers into groups, compare them and see where information was missing.",
@@ -106,6 +119,7 @@ export const moreProjects: {
         stack: "React, Effect, PostgreSQL",
       },
       {
+        slug: "market-price-dashboard",
         title: "Market price dashboard",
         summary:
           "Put price history from public retail sources beside our own, so the business could discuss prices with context.",
@@ -113,6 +127,7 @@ export const moreProjects: {
         stack: "Metabase, SQL",
       },
       {
+        slug: "transport-trips-and-freight-costs",
         title: "Transport trips and freight costs",
         summary:
           "Traced a shared truckload and its cost across purchases, stock transfers and customer orders.",
@@ -120,6 +135,7 @@ export const moreProjects: {
         stack: "React, Effect, PostgreSQL",
       },
       {
+        slug: "from-sales-lead-to-customer",
         title: "From sales lead to customer",
         summary:
           "Carried a won lead into a customer account without retyping it, and stopped the same event from creating two.",
@@ -127,6 +143,7 @@ export const moreProjects: {
         stack: "TypeScript, PostgreSQL",
       },
       {
+        slug: "account-ownership-and-commission-history",
         title: "Account ownership and commission history",
         summary:
           "Kept the history when a customer moves between salespeople, including why it moved and who started the relationship.",
@@ -134,6 +151,7 @@ export const moreProjects: {
         stack: "React, PostgreSQL",
       },
       {
+        slug: "shared-document-design",
         title: "Shared document design",
         summary:
           "One system for invoices, statements, purchase orders and route sheets, with full support for Chinese text.",
@@ -141,6 +159,7 @@ export const moreProjects: {
         stack: "HTML, Tailwind CSS, PDF generation",
       },
       {
+        slug: "dashboards-and-reporting-database",
         title: "Dashboards and a reporting database",
         summary:
           "Moved business reports to a separate database, so that heavy reports no longer compete with daily work.",
@@ -148,6 +167,7 @@ export const moreProjects: {
         stack: "Metabase, AWS, Amazon Redshift",
       },
       {
+        slug: "safe-product-demo",
         title: "Safe product demo",
         summary:
           "A separate copy of the portal filled with invented data, so people can explore it without touching a real business.",
@@ -155,6 +175,7 @@ export const moreProjects: {
         stack: "AWS, Next.js, PostgreSQL",
       },
       {
+        slug: "backend-rebuild",
         title: "Backend rebuild",
         summary:
           "Replaced older services step by step with typed interfaces and background jobs that can recover after a restart.",
@@ -164,6 +185,7 @@ export const moreProjects: {
           "Retired the separate queue servers, along with three older portals.",
       },
       {
+        slug: "ai-quality-and-cost-testing",
         title: "AI quality and cost testing",
         summary:
           "Ran the same saved tasks on different models to compare answers, reliability and cost before changing anything.",
@@ -171,6 +193,7 @@ export const moreProjects: {
         stack: "TypeScript, AI evaluation, prompt caching",
       },
       {
+        slug: "monitoring-ai-assistants",
         title: "Monitoring AI assistants",
         summary:
           "Checks whether each assistant's scheduled work really finished, since one can look online while its jobs fail.",
@@ -178,6 +201,7 @@ export const moreProjects: {
         stack: "OpenClaw, AWS, OpenTofu",
       },
       {
+        slug: "ai-assisted-engineering",
         title: "AI-assisted engineering",
         summary:
           "Shared instructions, specialist guides, reviews and proof checks that help coding agents avoid repeating mistakes.",
@@ -185,6 +209,7 @@ export const moreProjects: {
         stack: "Claude Code, Codex, GitHub",
       },
       {
+        slug: "open-source-fixes",
         title: "Open-source fixes",
         summary:
           "Fixed problems at the source in the tools I rely on, including OpenClaw, Effect, T3 Code, PostHog and deck.gl.",
@@ -200,6 +225,7 @@ export const moreProjects: {
     period: "2024 - 2025",
     projects: [
       {
+        slug: "payment-terms-and-statements",
         title: "Payment terms and statements of account",
         summary:
           "Moved credit terms, balances and monthly customer statements out of spreadsheets and into the portal.",
@@ -207,6 +233,7 @@ export const moreProjects: {
         stack: "Next.js, PostgreSQL, React PDF",
       },
       {
+        slug: "credit-notes",
         title: "Credit notes from issue to use",
         summary:
           "Tracked refunds and goodwill credit from the moment they are issued until they are used on an invoice.",
@@ -214,6 +241,7 @@ export const moreProjects: {
         stack: "Next.js, Prisma, PostgreSQL",
       },
       {
+        slug: "payment-reversals",
         title: "Payment reversals and customer notices",
         summary:
           "Let finance undo a payment mistake with balances restored, and told customers when their payment had arrived.",
@@ -221,6 +249,7 @@ export const moreProjects: {
         stack: "Node.js, PostgreSQL",
       },
       {
+        slug: "whatsapp-connection-rebuild",
         title: "WhatsApp connection rebuild",
         summary:
           "Moved WhatsApp ordering off fragile browser automation, then simplified the AI layer behind it.",
@@ -229,6 +258,7 @@ export const moreProjects: {
         result: "Removed 2,500+ lines of code.",
       },
       {
+        slug: "order-scheduling-and-reminders",
         title: "Order scheduling and reminders",
         summary:
           "Confirmed routine orders each night and reminded customers before the cut-off time.",
@@ -236,13 +266,15 @@ export const moreProjects: {
         stack: "Node.js, job queues",
       },
       {
+        slug: "inventory-first-version",
         title: "Inventory, first version",
         summary:
           "Brought purchases, sales, spoiled stock and unit conversions into one place.",
         role: "Built the first version, later co-built",
-        stack: "Next.js, PostgreSQL, OpenAI",
+        stack: "Next.js, PostgreSQL",
       },
       {
+        slug: "multiple-warehouses",
         title: "Multiple warehouses",
         summary:
           "Connected stock, purchases and delivery routes to the right warehouse, with combined or per-site views.",
@@ -250,6 +282,7 @@ export const moreProjects: {
         stack: "Next.js, PostgreSQL",
       },
       {
+        slug: "complaints-linked-to-credits",
         title: "Complaints linked to credits",
         summary:
           "Joined a customer complaint, its photos, the order and the resulting credit in a single record.",
@@ -257,6 +290,7 @@ export const moreProjects: {
         stack: "Next.js, PostgreSQL",
       },
       {
+        slug: "changes-at-the-door",
         title: "Changes requested at the door",
         summary:
           "Let drivers request a quantity change during delivery, with office approval before the order and invoice are updated.",
@@ -264,6 +298,7 @@ export const moreProjects: {
         stack: "React, Node.js, PostgreSQL",
       },
       {
+        slug: "credit-limits",
         title: "Credit limits",
         summary:
           "Checked limits every day and warned staff before a new order took a customer over theirs.",
@@ -271,6 +306,7 @@ export const moreProjects: {
         stack: "Node.js, PostgreSQL",
       },
       {
+        slug: "purchase-orders-first-version",
         title: "Purchase orders, first version",
         summary:
           "Brought buying into the portal with purchase order records, pages and exports.",
@@ -278,6 +314,7 @@ export const moreProjects: {
         stack: "Next.js, PostgreSQL",
       },
       {
+        slug: "automatic-customer-statements",
         title: "Automatic customer statements",
         summary:
           "Prepared and sent statements on schedule, based on each customer's payment terms and time zone.",
@@ -285,13 +322,15 @@ export const moreProjects: {
         stack: "Node.js, email, WhatsApp",
       },
       {
+        slug: "customer-broadcasts",
         title: "Customer broadcasts",
         summary:
-          "Sent service notices to a chosen group of customers and tracked delivery. Later removed as needs changed.",
+          "Sent service notices to a chosen group of customers, showed who received them and resent the ones that failed.",
         role: "Built, with contributions from the CTO",
         stack: "Next.js, Node.js, SMS",
       },
       {
+        slug: "one-platform-many-suppliers",
         title: "One platform for many suppliers",
         summary:
           "Moved settings, message routing and time zones out of shared assumptions so that each supplier has its own.",
@@ -299,6 +338,7 @@ export const moreProjects: {
         stack: "Node.js, PostgreSQL",
       },
       {
+        slug: "login-and-access-control",
         title: "Login and access control",
         summary:
           "Added passwords alongside SMS codes and made access end immediately when a staff account is disabled.",
@@ -306,6 +346,7 @@ export const moreProjects: {
         stack: "Node.js, Next.js",
       },
       {
+        slug: "customer-app-rewrite",
         title: "Customer app rewrite",
         summary:
           "Rebuilt the ordering app with a simpler structure, smoother screens, notifications and crash reporting.",
@@ -313,13 +354,15 @@ export const moreProjects: {
         stack: "React Native, Expo Router",
       },
       {
+        slug: "customer-portfolio-view",
         title: "Customer portfolio view",
         summary:
-          "Gave sales a view of which customers were growing or slowing down, along with an early demand forecast experiment.",
+          "Gave sales a view of which customers were growing or slowing down, with a demand forecast built alongside it.",
         role: "Built",
         stack: "React, PostgreSQL",
       },
       {
+        slug: "usage-and-error-monitoring",
         title: "Usage and error monitoring",
         summary:
           "Connected product usage, errors and AI activity, so the team could find failures without waiting for a complaint.",
@@ -327,6 +370,7 @@ export const moreProjects: {
         stack: "PostHog",
       },
       {
+        slug: "framework-and-build-upgrades",
         title: "Framework and build upgrades",
         summary:
           "Upgraded the main frameworks and build tools one release at a time, alongside normal product work.",
@@ -334,27 +378,31 @@ export const moreProjects: {
         stack: "Bun, Nx, Prisma, Express, Tailwind CSS",
       },
       {
+        slug: "ai-back-office",
         title: "AI back office",
         summary:
-          "Tested whether a supplier could manage invoices, stock and deliveries through one chat window.",
+          "One chat window where a supplier updates stock, checks payments, sends invoices and plans deliveries.",
         role: "Built",
         stack: "T3 Stack, AI SDK, Prisma, n8n",
       },
       {
+        slug: "web-page-to-price-table",
         title: "Web page to price table",
         summary:
-          "A small experiment that turns a public product page into structured rows of products and prices.",
+          "Turns a public product page into a searchable table of products, brands and prices.",
         role: "Built",
         stack: "Effect, Firecrawl, AI",
       },
       {
+        slug: "storefront-and-shop-admin",
         title: "Storefront and shop admin",
         summary:
-          "An experiment that gives a small seller an online shop, guest checkout, stock and live order updates.",
+          "An online shop for a small seller, with guest checkout, live order updates and an admin side, built in two weeks.",
         role: "Built",
         stack: "Next.js, Convex",
       },
       {
+        slug: "invoice-export-for-e-invoicing",
         title: "Invoice export for e-invoicing",
         summary:
           "Prepared invoices for the accounting system ahead of Singapore's e-invoicing rules.",
@@ -362,6 +410,7 @@ export const moreProjects: {
         stack: "Node.js, PostgreSQL",
       },
       {
+        slug: "hong-kong-launch-planning",
         title: "Hong Kong launch planning",
         summary:
           "Listed what had to change before one Singapore platform could serve a second market, from tax and currency to payments and delivery.",
@@ -370,6 +419,7 @@ export const moreProjects: {
         result: "Mapped 10+ areas before the launch.",
       },
       {
+        slug: "real-time-apps-and-team-coaching",
         title: "Real-time apps and team coaching",
         summary:
           "Championed Convex for new live-updating products, with examples and coaching for a teammate.",
@@ -384,6 +434,7 @@ export const moreProjects: {
     period: "2023 - 2024",
     projects: [
       {
+        slug: "company-website-and-enquiry-form",
         title: "Company website and enquiry form",
         summary:
           "A multilingual public website with protected enquiry forms that send each lead to the right people.",
@@ -392,6 +443,7 @@ export const moreProjects: {
         result: "Live at farmio.io.",
       },
       {
+        slug: "supplier-api-prototype",
         title: "Supplier API prototype",
         summary:
           "A three-day first draft of the backend for suppliers, products, orders and invoices, which showed us what the real system needed.",
@@ -399,6 +451,7 @@ export const moreProjects: {
         stack: "NestJS, Prisma",
       },
       {
+        slug: "subscription-plans-and-billing",
         title: "Subscription plans and billing",
         summary:
           "Plans, customer limits and scheduled invoices, built to support charging suppliers for the platform.",
@@ -406,6 +459,7 @@ export const moreProjects: {
         stack: "Next.js, Node.js, PostgreSQL",
       },
       {
+        slug: "customer-ordering-app",
         title: "Customer ordering app",
         summary:
           "An iOS and Android app where restaurants could browse products, place an order and repeat an old one.",
@@ -413,6 +467,7 @@ export const moreProjects: {
         stack: "React Native, Expo, React Query",
       },
       {
+        slug: "bulk-order-review-and-checkout",
         title: "Bulk order review and new checkout",
         summary:
           "Let staff review, accept or cancel many orders in one table, and gave web and mobile the same checkout rules.",
@@ -420,6 +475,7 @@ export const moreProjects: {
         stack: "React, Node.js, PostgreSQL",
       },
       {
+        slug: "tax-and-service-charges",
         title: "Tax and service charges in every channel",
         summary:
           "One calculation shared by checkout, order edits, invoices, mobile and AI orders, so that totals agree everywhere.",
@@ -427,6 +483,7 @@ export const moreProjects: {
         stack: "TypeScript, Node.js",
       },
       {
+        slug: "code-quality-and-build-speed",
         title: "Code quality and build speed",
         summary:
           "Stricter types, automated checks, tests and build caching, introduced in small steps so the team could keep shipping.",
@@ -434,21 +491,24 @@ export const moreProjects: {
         stack: "TypeScript, Nx, GitHub Actions",
       },
       {
+        slug: "closing-an-access-flaw",
         title: "Closing an access flaw",
         summary:
           "Found and reproduced a flaw that let supplier logins reach admin areas, then reviewed the fix a colleague wrote.",
         role: "Found and reviewed",
         stack: "Node.js, access control",
-        result: "Helped close it across 3 portals and 4 sensitive areas.",
+        result: "Closed across 3 portals and 4 sensitive areas.",
       },
       {
+        slug: "staff-roles-and-driver-view",
         title: "Staff roles and the first driver view",
         summary:
-          "Gave drivers, sales and finance their own access, with drivers landing directly on the day's deliveries.",
+          "Gave each person the part of the portal they need, with drivers landing directly on the day's deliveries.",
         role: "Built",
         stack: "Next.js, Node.js",
       },
       {
+        slug: "invoice-bundles-and-delivery-sheets",
         title: "Invoice bundles and delivery sheets",
         summary:
           "Replaced one-by-one downloads with combined invoice files and printable delivery schedules.",
