@@ -5,11 +5,10 @@ import Kokopilot1 from "@/public/work/data-assistant/kokopilot-in-the-portal.web
 import RouteOptimization2 from "@/public/work/delivery-planning-and-driver-app/automatic-assignment.webp";
 import RouteOptimization1 from "@/public/work/delivery-planning-and-driver-app/cover.webp";
 import RouteOptimization3 from "@/public/work/delivery-planning-and-driver-app/planning-board.webp";
-import GiveApp1 from "./images/give-app-1.webp";
+import Storefront from "@/public/work/storefront-and-shop-admin/02-storefront.webp";
 import GiveApp2 from "./images/give-app-2.webp";
 import GiveApp3 from "./images/give-app-3.webp";
 import GiveApp4 from "./images/give-app-4.webp";
-import InventoryForecast1 from "./images/inventory-forecast-1.webp";
 
 export const workExperiences = [
   {
@@ -75,7 +74,7 @@ export const workExperiences = [
             over-stocking, reducing fresh goods wastage by 20%.
           </>
         ),
-        images: [InventoryForecast1],
+        images: [],
         skills: [
           "Data Analysis",
           "Time Series Analysis",
@@ -94,7 +93,7 @@ export const workExperiences = [
             proceed to place the order.
           </>
         ),
-        images: [GiveApp1, GiveApp2, GiveApp3, GiveApp4],
+        images: [Storefront, GiveApp2, GiveApp3, GiveApp4],
         skills: ["React (TypeScript)", "Convex", "shadcn/ui", "Tailwind CSS"],
       },
     ],
