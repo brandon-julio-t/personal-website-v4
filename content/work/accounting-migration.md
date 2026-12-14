@@ -9,8 +9,8 @@ results:
   - "85K+ historical invoices renumbered into an audit-ready sequence without interrupting billing"
   - "Modeled: 1,600+ hours of manual posting replaced, assuming 30 seconds per record"
 order: 5
-cover: /work/accounting-migration/cover.webp#demo
-coverAlt: "The portal's invoice list, with numbers running in order from 01181."
+cover: /work/accounting-migration/close-up.webp
+coverAlt: "A close-up of the portal's invoice list, with numbers running in order from 01181 to 01184."
 ---
 
 ## The problem

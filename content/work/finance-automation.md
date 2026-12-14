@@ -9,8 +9,8 @@ results:
   - "After automatic order pauses went live, the share of Singapore invoices 2+ weeks late fell by 46%"
   - "Each bank transfer is now saved on its own, so an interrupted import keeps its progress"
 order: 4
-cover: /work/finance-automation/cover.webp#demo
-coverAlt: "The payment import screen, with eight bank transfers matched to invoices and ready to confirm."
+cover: /work/finance-automation/close-up.webp
+coverAlt: "Bank transfers in the payment import, each ticked and matched to a customer and invoice."
 ---
 
 ## The problem

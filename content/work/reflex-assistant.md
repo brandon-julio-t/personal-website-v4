@@ -9,8 +9,8 @@ results:
   - "Set up for 3 outside companies, each with its own separate assistant"
   - "Approval and recovery safeguards on 20+ high-risk actions"
 order: 2
-cover: /work/reflex-assistant/cover.webp#demo
-coverAlt: "Reflex answering which customers are overdue, with three names, amounts and days."
+cover: /work/reflex-assistant/close-up.webp
+coverAlt: "The Reflex mobile app. Someone asks which customers are overdue, and Reflex answers with three names, amounts and days."
 ---
 
 ## The problem
@@ -25,15 +25,15 @@ Staff already spend their day in chat, so a new dashboard would have been one mo
 
 Reflex is an assistant you message like a colleague. Ask it a question and it looks up the answer in the company's systems. Ask for a change, such as updating an order, and it checks your role before it acts. Ask it to "check this every morning" and it does, then reports back in the same chat.
 
-![Silent 20-second screen recording. Someone asks which customers are overdue, gets three names with amounts and days, then asks for the list every Monday at 9.](/work/reflex-assistant/01-ask-reflex.mp4#demo "One question, a short answer and a reminder that repeats.")
+![Silent 13-second walkthrough of the Reflex mobile app. Someone asks which customers are overdue, gets three names with amounts and days, then asks for the list every Monday at 9.](/work/reflex-assistant/01-ask-on-phone.mp4#demo "One question, a short answer and a reminder that repeats.")
 
 There are three parts:
 
 - **The assistant**, which runs on OpenClaw, an open-source agent engine. I built what surrounds it, and my fixes are merged into the project itself.
 - **The business tools**, a set of actions for orders, stock, payments, purchasing, expenses and customers. They use MCP, an open standard, so any compatible AI assistant can use them.
-- **The web portal**, where people sign in, chat with Reflex, connect their email and work tools, and manage shared company documents.
+- **The apps**, on phones and the web, where people sign in, chat with Reflex, connect their email and work tools, and manage shared company documents.
 
-![The Reflex chat list: a private chat with Reflex and three team groups for warehouse, deliveries and finance.](/work/reflex-assistant/05-chats.webp#demo "Reflex sits in the same list as the team's own groups.")
+![The Reflex mobile app: a chat list with Reflex at the top and team groups for warehouse, deliveries and finance below, beside an open chat with Reflex.](/work/reflex-assistant/05-chats-on-phone.webp "Reflex sits in the same list as the team's own groups.")
 
 ![The Reflex sign-in page and connections page, shown side by side in light and dark themes, with no accounts connected.](/work/reflex-assistant/04-portal-themes.webp "The web portal in light and dark.")
 
@@ -43,7 +43,7 @@ There are three parts:
 
 **Design for actions that half-finish.** A chat assistant can lose its connection after sending a change but before hearing back. Repeating the action blindly could do it twice. Never repeating it leaves people stuck. So the assistant first checks whether the change was saved, and only tries again when it's clear that it wasn't.
 
-![Silent 26-second screen recording. Someone asks Reflex to change an order to 20 trays and approves it. Reflex confirms, and the portal shows the order with 20 trays and the new total.](/work/reflex-assistant/02-approve-a-change.mp4#demo "Nothing is saved until a person approves, and then it checks the result.")
+![Silent 17-second walkthrough. Someone asks Reflex to change an order to 20 trays and approves it. Reflex confirms, and the portal shows the order with 20 trays and the new total.](/work/reflex-assistant/02-approve-on-phone.mp4#demo "Nothing is saved until a person approves, and then it checks the result.")
 
 **Give each company its own assistant.** Every outside company gets its own server, conversations and memory, with a shared portal in front. One company's information stays with that company by design.
 

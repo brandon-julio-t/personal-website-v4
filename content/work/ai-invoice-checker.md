@@ -9,8 +9,8 @@ results:
   - "6,000 invoices checked a month"
   - "A paid product, built for a company outside Farmio"
 order: 3
-cover: /work/ai-invoice-checker/cover.webp#demo
-coverAlt: "Invoisus after checking six invoices. Two are marked Has Problem in red and four are marked No Problem in green."
+cover: /work/ai-invoice-checker/close-up.webp
+coverAlt: "Invoisus after checking a batch. Two invoices are marked Has Problem, and the finding for one says the billed quantity is higher than delivered."
 ---
 
 ## The problem

@@ -9,8 +9,8 @@ results:
   - "Used in two-thirds of supplier portal screens within 14 months"
   - "The old interface kit was fully removed in January 2026"
 order: 8
-cover: /work/component-library-and-interface-quality/cover.webp#demo
-coverAlt: "The same portal screen with its date range calendar open, in the light theme on the left and the dark theme on the right."
+cover: /work/component-library-and-interface-quality/close-up.webp
+coverAlt: "The same date range calendar in the light theme and the dark theme."
 ---
 
 ## The problem

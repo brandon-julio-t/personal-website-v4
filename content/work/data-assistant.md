@@ -9,7 +9,7 @@ results:
   - "Grew from a page in the portal into its own product with saved conversations, charts and controlled access"
   - "Led to Reflex, the assistant now opened to 80+ staff"
 order: 10
-cover: /work/data-assistant/cover.webp#demo
+cover: /work/data-assistant/close-up.webp
 coverAlt: "Kokopilot answering which customers grew fastest last month, with a bar chart of October and November by customer."
 ---
 

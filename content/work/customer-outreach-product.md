@@ -9,8 +9,8 @@ results:
   - "Combined contacts, broadcasts, AI conversations and human handover in one live workspace"
   - "Rebuilt as a second product with separate workspaces for several companies"
 order: 11
-cover: /work/customer-outreach-product/cover.webp#demo
-coverAlt: "A customer chat where the AI answers, then a colleague takes over. The side panel shows AI Disabled and the reason."
+cover: /work/customer-outreach-product/close-up.webp
+coverAlt: "A customer asks about a logo and price. The AI says a colleague will help, then Riley replies with a quote."
 ---
 
 ## The problem

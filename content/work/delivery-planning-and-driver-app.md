@@ -9,8 +9,8 @@ results:
   - "Deliveries, cash collections and pickups moved onto one board that planners and drivers share"
   - "Jobs can be assigned in one step from each driver's area and vehicle capacity"
 order: 7
-cover: /work/delivery-planning-and-driver-app/cover.webp#demo
-coverAlt: "The task planning screen: a Singapore map with delivery stops coloured by driver, above a column for each driver."
+cover: /work/delivery-planning-and-driver-app/close-up.webp
+coverAlt: "A map of Singapore with delivery stops coloured by driver, beside the driver's phone screen with the order and a Confirm delivery button."
 ---
 
 ## The problem

@@ -3,7 +3,7 @@ import OrderAI2 from "@/public/work/ai-ordering/02-order-from-chat.webp";
 import Kokopilot2 from "@/public/work/data-assistant/answer-with-table.webp";
 import Kokopilot1 from "@/public/work/data-assistant/kokopilot-in-the-portal.webp";
 import RouteOptimization2 from "@/public/work/delivery-planning-and-driver-app/automatic-assignment.webp";
-import RouteOptimization1 from "@/public/work/delivery-planning-and-driver-app/cover.webp";
+import RouteOptimization1 from "@/public/work/delivery-planning-and-driver-app/close-up.webp";
 import RouteOptimization3 from "@/public/work/delivery-planning-and-driver-app/planning-board.webp";
 import Storefront from "@/public/work/storefront-and-shop-admin/02-storefront.webp";
 import GiveApp2 from "./images/give-app-2.webp";

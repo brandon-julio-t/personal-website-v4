@@ -9,8 +9,8 @@ results:
   - "Reached over half of monthly orders within 3 months of going live in 2024"
   - "With a colleague's standing-order feature, orders typed by hand fell from 50% to 1.3% while monthly volume grew over 80%"
 order: 1
-cover: /work/ai-ordering/cover.webp#demo
-coverAlt: "The portal's message inbox. A customer corrects 12 trays to 15 and the AI answers that the order is now 15 trays."
+cover: /work/ai-ordering/close-up.webp
+coverAlt: "The AI confirms an order for Friday 18 December, above the same order in the portal with its products and prices."
 ---
 
 ## The problem

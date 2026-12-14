@@ -9,8 +9,8 @@ results:
   - "Orders with complete product costs rose from under 1% to 60%+ of a month's orders"
   - "With colleagues, cut the logistics team's daily packing preparation from 30-40 minutes to 5"
 order: 6
-cover: /work/operations-portal/cover.webp#demo
-coverAlt: "An order in the portal, with its products, total, delivery proof and the customer messages it came from."
+cover: /work/operations-portal/close-up.webp
+coverAlt: "An order in the portal, with its products, prices, quantities and total."
 ---
 
 ## The problem
