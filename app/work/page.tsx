@@ -46,6 +46,12 @@ export default async function WorkPage() {
           <TypographyH4 className="text-center" asChild>
             <h2>More Projects</h2>
           </TypographyH4>
+          <TypographyMuted className="mt-2 text-center">
+            <b>Built</b> means I did most or all of the work. <b>Co-built</b>{" "}
+            means colleagues did a material part. <b>Led</b> means I directed
+            and delivered it, with AI coding agents writing much of the code
+            from 2026. A result appears only where I have evidence for it.
+          </TypographyMuted>
         </BlurFade>
 
         {moreProjects.map(({ era, period, projects }) => (
@@ -57,12 +63,18 @@ export default async function WorkPage() {
               </header>
 
               <ul className="flex flex-col gap-3">
-                {projects.map(({ title, summary }) => (
+                {projects.map(({ title, summary, role, stack, result }) => (
                   <li key={title} className="flex flex-col gap-0.5 text-sm">
                     <span className="font-medium">{title}</span>
                     <span className="text-muted-foreground leading-relaxed">
                       {summary}
                     </span>
+                    {result && <span>Result: {result}</span>}
+                    {role && (
+                      <span className="text-muted-foreground text-xs">
+                        {role} · {stack}
+                      </span>
+                    )}
                   </li>
                 ))}
               </ul>

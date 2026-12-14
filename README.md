@@ -37,7 +37,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 
 This repository is public, so commit only content that is ready for anyone to read.
 
-1. Copy `content/work/coming-soon.md` to `content/work/<slug>.md` and fill in the front matter. Every field in the sample is required except `draft`. Add `order: 1`, `order: 2` and so on to set the position on `/work`.
+1. Copy an existing file in `content/work/` to `content/work/<slug>.md` and fill in the front matter. Every field is required except `draft` and `order`, which sets the position on `/work`.
 2. Put images and videos in `public/work/<slug>/` and reference them as `/work/<slug>/<file>`.
    - Image or video: `![Alt text](/work/<slug>/orders.webp "Optional caption")`, on its own line.
    - Each `name.mp4` needs a poster beside it called `name.webp`, with the same proportions.

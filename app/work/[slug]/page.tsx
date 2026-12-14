@@ -80,7 +80,7 @@ export default async function CaseStudyPage({
       <BlurFade inView>
         <section className="flex flex-col gap-2">
           <TypographyH4 asChild>
-            <h2>Results</h2>
+            <h2>Key results</h2>
           </TypographyH4>
           <ul className="ml-6 list-disc text-base/relaxed">
             {caseStudy.results.map((result) => (
