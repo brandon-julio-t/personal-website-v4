@@ -28,6 +28,7 @@ import SQLBasic from "./images/SQL (Basic).png";
 import TokopediaSTARTSummit from "./images/Tokopedia START Summit.png";
 import TypingSpeed from "./images/Typing Speed.jpg";
 import AnimationsOnTheWeb from "./images/animations-on-the-web.webp";
+import Micro1AIInterviewCertified from "./images/micro1 AI Interview Certified.jpg";
 
 export default function Certificate() {
   const highlights = certificates
@@ -201,5 +202,11 @@ const certificates = [
     src: AnimationsOnTheWeb,
     highlight: true,
     url: "",
+  },
+  {
+    label: "micro1 AI Interview Certified",
+    src: Micro1AIInterviewCertified,
+    highlight: true,
+    url: "https://micro1-portal-data.s3.amazonaws.com/engineer-certificates/m1-1797307069-8cadde47-d351-400d-bd16-d0e517e8a76f.jpg",
   },
 ];
