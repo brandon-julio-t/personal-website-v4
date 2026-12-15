@@ -8,7 +8,7 @@ import WorkExperience from "./_components/work-experience";
 
 export default function Home() {
   return (
-    <main className="container my-6 flex max-w-2xl flex-col gap-12 md:my-8 lg:my-16 xl:my-24">
+    <main className="container mt-6 mb-12 flex max-w-2xl flex-col gap-12 md:mt-8 lg:mt-16 xl:mt-24">
       <Hero />
       <Contacts />
       <WorkExperience />

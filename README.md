@@ -39,13 +39,13 @@ This repository is public, so commit only content that is ready for anyone to re
 
 Case studies and projects share one format and one address, `/work/<slug>`, so a slug must be unique across both folders.
 
-| Page       | File                         | Shown on `/work` as         |
-| ---------- | ---------------------------- | --------------------------- |
-| Case study | `content/work/<slug>.md`     | A large card                |
+| Page       | File                         | Shown on `/work` as          |
+| ---------- | ---------------------------- | ---------------------------- |
+| Case study | `content/work/<slug>.md`     | A large card                 |
 | Project    | `content/projects/<slug>.md` | A card under "More Projects" |
 
 1. Copy an existing file in the same folder and fill in the front matter. `results` is required for case studies and optional for projects. `coverCaption` and `draft` are always optional, and `order` sets the position of a case study.
-2. For a project, add an entry with the same `slug` to `content/more-projects.ts`, which also sets the order. An entry without a `slug` is shown without a picture or link. The card picture is the page's `cover`.
+2. For a project, add an entry with the same `slug` to `content/more-projects.ts`, which also sets the order. An entry without a `slug` has no page or link. When no screens exist, give it a `cover` and `coverAlt` for an illustration that says it is one. The card picture is the page's `cover`.
 3. Put images and videos in `public/work/<slug>/` and reference them as `/work/<slug>/<file>`.
    - Image or video: `![Alt text](/work/<slug>/orders.webp "Optional caption")`, on its own line.
    - Each `name.mp4` needs a poster beside it called `name.webp`, with the same proportions.

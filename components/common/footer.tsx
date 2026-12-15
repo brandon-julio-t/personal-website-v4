@@ -3,41 +3,41 @@
 import { useTheme } from "next-themes";
 import Link from "next/link";
 import { SparklesCore } from "../ui.aceternity/sparkles";
-import { Button } from "../ui/button";
 import { TypographyMuted } from "../ui/typography";
 
 const Footer = () => {
   const { resolvedTheme } = useTheme();
 
   return (
-    <div className="flex w-full flex-col items-center justify-center gap-4 rounded-md">
-      <div className="flex flex-col gap-4">
-        <section className="flex flex-col md:flex-row md:flex-wrap md:justify-center">
-          {credits.map((credit, idx) => (
-            <Button
-              key={idx}
-              variant="link"
-              className="text-muted-foreground w-full text-center"
-              asChild
+    <footer className="container flex max-w-2xl flex-col items-center gap-3 text-center">
+      <p className="text-muted-foreground text-xs font-medium tracking-widest uppercase">
+        Built with
+      </p>
+
+      <ul className="flex flex-row flex-wrap justify-center gap-x-4 gap-y-1.5 text-sm">
+        {credits.map((credit) => (
+          <li key={credit.name}>
+            <Link
+              href={credit.href}
+              target="_blank"
+              className="text-muted-foreground hover:text-foreground focus-visible:text-foreground underline-offset-4 transition-colors hover:underline"
             >
-              <Link href={credit.href} target="_blank">
-                {credit.name}
-              </Link>
-            </Button>
-          ))}
-        </section>
+              {credit.name}
+            </Link>
+          </li>
+        ))}
+      </ul>
 
-        <TypographyMuted className="text-center">
-          &copy; {new Date().getFullYear()}
-        </TypographyMuted>
-      </div>
+      <TypographyMuted className="text-xs">
+        &copy; {new Date().getFullYear()} Brandon Julio Thenaro
+      </TypographyMuted>
 
-      <div className="relative h-40 w-full">
+      <div className="relative mt-3 h-24 w-full">
         {/* Gradients */}
-        <div className="absolute inset-x-20 top-0 h-[2px] w-3/4 bg-linear-to-r from-transparent via-indigo-500 to-transparent blur-xs" />
-        <div className="absolute inset-x-20 top-0 h-px w-3/4 bg-linear-to-r from-transparent via-indigo-500 to-transparent" />
-        <div className="absolute inset-x-60 top-0 h-[5px] w-1/4 bg-linear-to-r from-transparent via-sky-500 to-transparent blur-xs" />
-        <div className="absolute inset-x-60 top-0 h-px w-1/4 bg-linear-to-r from-transparent via-sky-500 to-transparent" />
+        <div className="absolute inset-x-[12.5%] top-0 h-[2px] bg-linear-to-r from-transparent via-indigo-500 to-transparent blur-xs" />
+        <div className="absolute inset-x-[12.5%] top-0 h-px bg-linear-to-r from-transparent via-indigo-500 to-transparent" />
+        <div className="absolute inset-x-[37.5%] top-0 h-[5px] bg-linear-to-r from-transparent via-sky-500 to-transparent blur-xs" />
+        <div className="absolute inset-x-[37.5%] top-0 h-px bg-linear-to-r from-transparent via-sky-500 to-transparent" />
 
         {/* Core component */}
         <SparklesCore
@@ -50,9 +50,9 @@ const Footer = () => {
         />
 
         {/* Radial Gradient to prevent sharp edges */}
-        <div className="bg-background absolute inset-0 h-full w-full [mask-image:radial-gradient(350px_200px_at_top,transparent_20%,white)]"></div>
+        <div className="bg-background absolute inset-0 h-full w-full [mask-image:radial-gradient(320px_120px_at_top,transparent_20%,white)]"></div>
       </div>
-    </div>
+    </footer>
   );
 };
 

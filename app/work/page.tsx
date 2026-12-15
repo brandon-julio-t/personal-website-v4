@@ -6,6 +6,8 @@ import {
 } from "@/components/ui/typography";
 import { moreProjects } from "@/content/more-projects";
 import { getCaseStudies, getProjects } from "@/lib/work";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { ExternalLinkIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -26,9 +28,18 @@ export default async function WorkPage() {
   return (
     <main data-wide className="flex scroll-mt-40 flex-col gap-12">
       <div className="flex flex-col gap-4">
-        <TypographyH3 asChild>
-          <h1>Work</h1>
-        </TypographyH3>
+        <header className="flex flex-row flex-wrap items-center justify-between gap-x-4 gap-y-3">
+          <TypographyH3 asChild>
+            <h1>Work</h1>
+          </TypographyH3>
+          <Button asChild>
+            <Link href="https://github.com/brandon-julio-t" target="_blank">
+              <FontAwesomeIcon icon={faGithub} />
+              Open source on GitHub
+              <ExternalLinkIcon />
+            </Link>
+          </Button>
+        </header>
 
         {caseStudies.length > 0 && (
           <section>
@@ -76,15 +87,6 @@ export default async function WorkPage() {
           </section>
         ))}
       </section>
-
-      <div className="mx-auto w-full max-w-none sm:max-w-xs">
-        <Button variant="outline" className="w-full" asChild>
-          <Link href="https://github.com/brandon-julio-t" target="_blank">
-            Open source on GitHub
-            <ExternalLinkIcon />
-          </Link>
-        </Button>
-      </div>
     </main>
   );
 }

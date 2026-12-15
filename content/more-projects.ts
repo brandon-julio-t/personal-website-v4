@@ -6,6 +6,9 @@ export interface Project {
   role?: string;
   stack?: string;
   result?: string;
+  /** An illustrated cover for a project with no page, in `public/work/`. */
+  cover?: string;
+  coverAlt?: string;
 }
 
 /** Projects beyond the case studies, newest era first. */
@@ -534,12 +537,18 @@ export const moreProjects: {
       },
       {
         title: "Tourist Destination Ticket War",
+        cover: "/work/tourist-destination-ticket-war/cover.webp",
+        coverAlt:
+          "Illustration of a vote on three holiday destinations, with a ticket confirming one counted vote.",
         summary:
           "Internal app where employees raced to pick their company holiday destination. Built to carry 100 people at once and count every vote exactly once.",
         stack: "React, TypeScript, Laravel, database locking",
       },
       {
         title: "Messier",
+        cover: "/work/messier/cover.webp",
+        coverAlt:
+          "Illustration of a lab teaching dashboard with a class schedule, assistant tasks and student results.",
         summary:
           "The platform behind BINUS lab classes. Maintained and optimized it, and added features for teaching assistant tasks, schedules, KPIs, student results and course information.",
         stack: "C#, .NET, SQL Server",
@@ -552,24 +561,36 @@ export const moreProjects: {
     projects: [
       {
         title: "Steam clone",
+        cover: "/work/steam-clone/cover.webp",
+        coverAlt:
+          "Illustration of a game store with a featured game, a grid of games and a cart.",
         summary:
           "A web app modelled on Steam, with an Angular front end, a Go back end and automated builds.",
         stack: "Angular, Go, CI/CD",
       },
       {
         title: "Reddit clone for Android",
+        cover: "/work/reddit-clone-for-android/cover.webp",
+        coverAlt:
+          "Illustration of a phone app with voted threads beside a comment thread.",
         summary:
           "A mobile app with profiles, threads, votes and comments, backed by Firebase.",
         stack: "Kotlin, Android Studio, Firebase",
       },
       {
         title: "Banking desktop app",
+        cover: "/work/banking-desktop-app/cover.webp",
+        coverAlt:
+          "Illustration of a ledger window, a queue ticket and a transfer form.",
         summary:
           "Queue tickets, money transfers and ledger accounting, designed in UML first.",
         stack: "C#, .NET, UML",
       },
       {
         title: "Souls-like tower defense",
+        cover: "/work/souls-like-tower-defense/cover.webp",
+        coverAlt:
+          "Illustration of a 3D game scene with towers, enemies on a path and a boss health bar.",
         summary: "A 3D game that mixes tower defense with souls-like combat.",
         stack: "Unity, C#",
       },

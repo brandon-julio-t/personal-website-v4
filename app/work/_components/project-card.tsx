@@ -1,11 +1,12 @@
 import type { Project } from "@/content/more-projects";
 import { fillContributionTotals } from "@/lib/open-source";
 import type { WorkPage } from "@/lib/work";
+import Image from "next/image";
 import Link from "next/link";
 import { CoverImage } from "./cover-image";
 
 export async function ProjectCard({
-  project: { title, summary, role, stack, result },
+  project: { title, summary, role, stack, result, cover, coverAlt },
   page,
 }: {
   project: Project;
@@ -15,14 +16,27 @@ export async function ProjectCard({
   if (!page) {
     return (
       <li className="flex flex-col overflow-hidden rounded-xl border text-sm">
-        <div className="flex aspect-video items-end border-b bg-slate-800 p-3 sm:p-5">
-          <h4 className="text-base leading-tight font-semibold tracking-tight text-balance text-white sm:text-2xl/tight">
-            {title}
-          </h4>
-        </div>
-        <div className="text-muted-foreground flex flex-col gap-1 p-3 wrap-anywhere sm:p-4">
-          <p className="leading-relaxed">{summary}</p>
-          {stack && <p className="text-xs max-sm:hidden">{stack}</p>}
+        {cover && (
+          <div className="bg-muted relative aspect-video overflow-hidden border-b">
+            <Image
+              src={cover}
+              alt={coverAlt ?? ""}
+              fill
+              sizes="(min-width: 64rem) 20rem, 50vw"
+              className="object-cover"
+            />
+          </div>
+        )}
+        <div className="flex flex-col gap-1 p-3 wrap-anywhere sm:p-4">
+          <h4 className="leading-snug font-medium">{title}</h4>
+          <p className="text-muted-foreground leading-relaxed max-sm:hidden">
+            {summary}
+          </p>
+          {stack && (
+            <p className="text-muted-foreground text-xs max-sm:hidden">
+              {stack}
+            </p>
+          )}
         </div>
       </li>
     );
