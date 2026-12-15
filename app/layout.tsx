@@ -40,9 +40,63 @@ const fontMono = localFont({
   variable: "--font-mono",
 });
 
+const SITE_URL = "https://www.brandonjuliothenaro.my.id";
+const DESCRIPTION =
+  "Tech Lead at Farmio and full-stack Software Engineer. Built the AI ordering system and ERP behind 48K+ orders in Singapore and Hong Kong, with 90+ open-source contributions to OpenClaw, Effect and T3 Code. Open to remote roles.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: `Brandon Julio Thenaro | ${JOB_TITLE}`,
-  description: `Lifelong learner | ${JOB_TITLE}`,
+  description: DESCRIPTION,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "profile",
+    url: SITE_URL,
+    siteName: "Brandon Julio Thenaro",
+    title: `Brandon Julio Thenaro | ${JOB_TITLE}`,
+    description: DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    creator: "@brandon_julio_t",
+    title: `Brandon Julio Thenaro | ${JOB_TITLE}`,
+    description: DESCRIPTION,
+  },
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Brandon Julio Thenaro",
+  jobTitle: JOB_TITLE,
+  url: SITE_URL,
+  email: "mailto:brandon.julio.t@icloud.com",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Medan",
+    addressCountry: "ID",
+  },
+  worksFor: {
+    "@type": "Organization",
+    name: "Farmio",
+    url: "https://farmio.io",
+  },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "BINUS University" },
+  sameAs: [
+    "https://www.linkedin.com/in/brandonjuliothenaro/",
+    "https://github.com/brandon-julio-t",
+    "https://x.com/brandon_julio_t",
+  ],
+  knowsAbout: [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Effect",
+    "PostgreSQL",
+    "AWS",
+    "AI agents",
+    "MCP",
+  ],
 };
 
 export default function RootLayout({
@@ -57,6 +111,12 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
         <ConvexClientProvider>
           <ThemeProvider
             attribute="class"

@@ -5,13 +5,18 @@ import {
   faLinkedin,
   faTwitter,
 } from "@fortawesome/free-brands-svg-icons";
-import { faFileAlt } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faFileAlt } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Link from "next/link";
 import { Button } from "../ui/button";
 import { DarkModeToggle } from "../ui/dark-mode-toggle";
 
 const contacts = [
+  {
+    href: "mailto:brandon.julio.t@icloud.com",
+    icon: faEnvelope,
+    title: "Email",
+  },
   // {
   //   href: "https://www.facebook.com/profile.php?id=100008724798107",
   //   icon: faFacebook,
