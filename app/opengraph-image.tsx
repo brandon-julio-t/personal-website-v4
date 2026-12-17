@@ -24,7 +24,7 @@ export default function OpengraphImage() {
         Tech Lead · Full-stack Software Engineer
       </div>
       <div style={{ fontSize: 28, marginTop: 40, color: "#a5b4fc" }}>
-        Owns engineering end to end · 90+ open-source contributions
+        Owns engineering end to end · 100+ open-source contributions
       </div>
       <div style={{ fontSize: 24, marginTop: 48, color: "#818cf8" }}>
         brandonjuliothenaro.my.id
