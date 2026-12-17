@@ -55,7 +55,8 @@ export default function Hero() {
                 Farmio
               </Link>
             </Button>
-            .
+            , owning engineering end to end, from product and AI to
+            infrastructure and production.
           </>,
         ].map((item, index) => (
           <TypographyP key={index}>{item}</TypographyP>

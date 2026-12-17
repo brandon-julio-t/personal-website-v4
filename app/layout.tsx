@@ -42,7 +42,7 @@ const fontMono = localFont({
 
 const SITE_URL = "https://www.brandonjuliothenaro.my.id";
 const DESCRIPTION =
-  "Tech Lead at Farmio and full-stack Software Engineer. Built the AI ordering system and ERP behind 48K+ orders in Singapore and Hong Kong, with 90+ open-source contributions to OpenClaw, Effect and T3 Code. Open to remote roles.";
+  "Tech Lead at Farmio, owning engineering end to end from product and AI to AWS infrastructure and production. AI ordering creates 85% of customer orders in Singapore and Hong Kong. 90+ open-source contributions to OpenClaw, Effect and T3 Code. Open to remote roles.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

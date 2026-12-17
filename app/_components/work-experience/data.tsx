@@ -5,7 +5,7 @@ export const workExperiences = [
     period: "2023 - present",
     jobTitle: "Technical Lead, AI & Platform",
     description:
-      "Joined as a Software Engineer in 2023, became Senior Software Engineer in 2024 and Technical Lead, AI & Platform in 2025, leading architecture, AI systems, and production operations across Singapore and Hong Kong. Built the platform that runs orders, invoicing, payments, inventory and delivery, the AI that takes orders from chat, and Kokopilot, the company's business intelligence assistant.",
+      "Joined as a Software Engineer in 2023, became Senior Software Engineer in 2024 and Technical Lead, AI & Platform in 2025, owning engineering end to end across Singapore and Hong Kong, from product and AI to AWS infrastructure, CI/CD and production. Built the platform that runs orders, invoicing, payments, inventory and delivery, the AI that takes orders from chat, and Kokopilot, the company's business intelligence assistant.",
     /** Puts the way into the case studies right after this role. */
     hasCaseStudies: true,
   },
