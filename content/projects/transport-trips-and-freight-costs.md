@@ -1,7 +1,7 @@
 ---
 title: "One truck, many loads, and a cost for each"
 period: "Nov to Dec 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Trips link a shared truckload and its freight bill to the purchases, stock transfers and customer orders on board."
 cover: /work/transport-trips-and-freight-costs/cover.webp

@@ -1,7 +1,7 @@
 ---
 title: "Change the stock, keep the customer's order"
 period: "Nov 2025 to Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Staff can supply a different product, replace a damaged one or exchange it on the next delivery, and the customer's order and price stay intact."
 cover: /work/exchanges-replacements-and-swaps/cover.webp

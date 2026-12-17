@@ -1,7 +1,7 @@
 ---
 title: "Knowing when a shipment will land"
 period: "Apr to Jun 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "Next.js", "React", "Convex"]
 summary: "Sea and air shipments in one list, with the first promised arrival date kept beside the latest one."
 cover: /work/shipment-arrival-tracking/cover.webp

@@ -1,7 +1,7 @@
 ---
 title: "Reflex: an AI operations assistant people reach through chat"
 period: "Aug 2026 to present"
-role: "Technical Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "OpenClaw", "MCP", "Effect", "Next.js", "React", "PostgreSQL", "AWS", "OpenTofu"]
 summary: "An assistant that answers business questions, carries out approved work and follows up on schedule, inside the chat apps people already use."
 results:

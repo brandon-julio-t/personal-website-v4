@@ -1,7 +1,7 @@
 ---
 title: "The portal that runs a food supplier's day"
 period: "Aug 2023 to present"
-role: "Software Engineer, then Senior Software Engineer, now Technical Lead at Farmio"
+role: "Software Engineer, then Senior Software Engineer, now Staff Software Engineer at Farmio"
 stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "shadcn/ui", "Effect", "PostgreSQL", "Drizzle"]
 summary: "One web portal where sales, pricing, purchasing, warehouse and finance teams work from the same records."
 results:

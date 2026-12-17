@@ -1,7 +1,7 @@
 ---
 title: "AI ordering: 99.8% of orders created without anyone typing them"
 period: "Jul 2023 to present"
-role: "Software Engineer, then Senior Software Engineer, now Technical Lead at Farmio"
+role: "Software Engineer, then Senior Software Engineer, now Staff Software Engineer at Farmio"
 stack: ["TypeScript", "Effect", "Bun", "PostgreSQL", "OpenAI models", "Vercel AI SDK", "OpenAI Agents SDK", "Next.js", "React"]
 summary: "Restaurants order by sending a normal chat message, and AI turns it into a confirmed order in the system."
 results:

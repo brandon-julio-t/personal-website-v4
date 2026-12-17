@@ -1,7 +1,7 @@
 ---
 title: "One platform, two markets: building for Hong Kong"
 period: "Nov 2025 to present"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "Next.js", "React", "Effect", "PostgreSQL"]
 summary: "The portal that ran Singapore learned a second currency, language, address system and way to pay."
 results:

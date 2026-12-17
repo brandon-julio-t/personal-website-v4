@@ -1,1 +1,1 @@
-export const JOB_TITLE = "Technical Lead, AI & Platform";
+export const JOB_TITLE = "Staff Software Engineer, AI & Platform";

@@ -1,7 +1,7 @@
 ---
 title: "Seeing the market on a map"
 period: "Dec 2025 to Apr 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Next.js", "MapLibre", "deck.gl"]
 summary: "A fast map of every store we serve, with search, filters and colours for planning where to grow."
 cover: /work/location-map-for-planning/cover.webp

@@ -1,7 +1,7 @@
 ---
 title: "Market prices beside our own, on one screen"
 period: "Oct 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["Metabase", "SQL", "Amazon Redshift"]
 summary: "A dashboard that puts a year of public shelf prices beside our own, so pricing talks start from the same facts."
 results:

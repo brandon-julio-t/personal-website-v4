@@ -1,7 +1,7 @@
 ---
 title: "Customer statements that send themselves"
 period: "Oct 2024 to Jun 2026"
-role: "Senior Software Engineer, then Technical Lead at Farmio"
+role: "Senior Software Engineer, then Staff Software Engineer at Farmio"
 stack: ["TypeScript", "Node.js", "Effect", "PostgreSQL", "WhatsApp", "Email"]
 summary: "Prepares and sends each customer's statement on schedule, based on their payment terms and time zone."
 cover: /work/automatic-customer-statements/cover.webp

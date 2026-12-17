@@ -1,7 +1,7 @@
 ---
 title: "Teaching coding agents to learn from their mistakes"
 period: "Jan 2026 to present"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["Claude Code", "Codex", "GitHub", "Lean", "TypeScript"]
 summary: "Shared instructions, specialist guides, independent reviews and proof checks help AI coding agents avoid repeating mistakes."
 cover: /work/ai-assisted-engineering/cover.webp

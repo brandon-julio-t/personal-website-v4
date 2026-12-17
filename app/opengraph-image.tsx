@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Brandon Julio Thenaro, Tech Lead and Software Engineer";
+export const alt =
+  "Brandon Julio Thenaro, Staff Software Engineer and Tech Lead";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -21,7 +22,7 @@ export default function OpengraphImage() {
     >
       <div style={{ fontSize: 72, fontWeight: 700 }}>Brandon Julio Thenaro</div>
       <div style={{ fontSize: 36, marginTop: 24, color: "#c7d2fe" }}>
-        Tech Lead · Full-stack Software Engineer
+        Staff Software Engineer · Tech Lead · Full stack
       </div>
       <div style={{ fontSize: 28, marginTop: 40, color: "#a5b4fc" }}>
         Owns engineering end to end · 100+ open-source contributions

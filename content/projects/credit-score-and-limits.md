@@ -1,7 +1,7 @@
 ---
 title: "A credit grade anyone can explain"
 period: "Sep to Dec 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Each customer gets a grade from their own payment history, the facts behind it and a suggested limit for a person to review."
 cover: /work/credit-score-and-limits/cover.webp

@@ -1,7 +1,7 @@
 ---
 title: "Delivery planning and the driver app"
 period: "May 2024 to Dec 2025, with later improvements"
-role: "Senior Software Engineer, then Technical Lead. Co-built."
+role: "Senior Software Engineer, then Staff Software Engineer. Co-built."
 stack: ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "Leaflet", "drag-and-drop tools", "VROOM", "Vehicle routing (VRP)"]
 summary: "One planning board, map and phone screen for a food supplier's deliveries, cash collections and pickups."
 results:

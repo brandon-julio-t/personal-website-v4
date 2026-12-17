@@ -1,7 +1,7 @@
 ---
 title: "An AI invoice checker for a wholesale distributor"
 period: "Sep 2025 to Nov 2026"
-role: "Sole engineer (Senior Software Engineer, then Technical Lead at Farmio)"
+role: "Sole engineer (Senior Software Engineer, then Staff Software Engineer at Farmio)"
 stack: ["TypeScript", "Next.js", "React", "Convex", "Cloudflare R2", "OpenAI and Google models", "Tailwind CSS", "Google Sheets API"]
 summary: "Finance uploads a batch of scanned invoices, and AI flags the ones with a problem and shows the pages behind it."
 results:

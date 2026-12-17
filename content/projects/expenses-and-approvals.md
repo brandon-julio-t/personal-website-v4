@@ -1,7 +1,7 @@
 ---
 title: "Every expense, one trail"
 period: "Aug to Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Claims, bills, petty cash and recurring costs share one path from receipt to payment."
 cover: /work/expenses-and-approvals/cover.webp

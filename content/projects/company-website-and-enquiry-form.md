@@ -1,7 +1,7 @@
 ---
 title: "Company website and enquiry form"
 period: "Aug 2023 to present"
-role: "Software Engineer at Farmio when it launched, now Technical Lead"
+role: "Software Engineer at Farmio when it launched, now Staff Software Engineer"
 stack: ["Next.js", "React", "Tailwind CSS", "AWS Lambda", "TypeScript"]
 summary: "Farmio's public website in three languages, with a protected form that sends each enquiry to the right people."
 results:

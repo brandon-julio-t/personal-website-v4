@@ -1,7 +1,7 @@
 ---
 title: "Moving years of accounting records to Xero, and renumbering 90K+ invoices"
 period: "Apr 2026 to Nov 2026"
-role: "Technical Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "PostgreSQL", "Drizzle", "Xero", "Metabase", "PDF generation"]
 summary: "Two one-time projects that gave finance an unbroken invoice sequence and a reconciled set of books in Xero."
 results:

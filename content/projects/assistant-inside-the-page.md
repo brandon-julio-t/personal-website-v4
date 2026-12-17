@@ -1,7 +1,7 @@
 ---
 title: "An assistant that works on the page you have open"
 period: "Mar to Jul 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "AI SDK"]
 summary: "An assistant that could read and operate the screen in front of the user, inside their own browser."
 cover: /work/assistant-inside-the-page/cover.webp

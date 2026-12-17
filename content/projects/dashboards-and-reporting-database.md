@@ -1,7 +1,7 @@
 ---
 title: "Reports that leave the ordering system alone"
 period: "Feb to Jun 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack:
   [
     "Metabase",

@@ -1,7 +1,7 @@
 ---
 title: "What each order really earned"
 period: "Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Every product on an order traces back to the stock it came from and the price we paid for it."
 results:

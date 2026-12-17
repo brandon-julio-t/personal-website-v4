@@ -1,7 +1,7 @@
 ---
 title: "A full product demo with an invented business inside"
 period: "Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["Next.js", "PostgreSQL", "AWS", "OpenTofu"]
 summary: "A separate copy of the portal, filled with invented data, so people can explore the real product freely."
 results:

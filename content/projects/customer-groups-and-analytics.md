@@ -1,7 +1,7 @@
 ---
 title: "Knowing who you sell to"
 period: "Oct 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Customers sorted by type, size and cuisine, so teams can compare them and see which groups buy what."
 cover: /work/customer-groups-and-analytics/cover.webp

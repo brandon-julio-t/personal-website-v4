@@ -1,7 +1,7 @@
 ---
 title: "Who looks after each customer, and how that changed"
 period: "Feb to Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Effect", "PostgreSQL"]
 summary: "Every customer keeps a history of salespeople, with the date, the reason and the person who made each change."
 cover: /work/account-ownership-and-commission-history/cover.webp

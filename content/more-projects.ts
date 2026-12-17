@@ -18,7 +18,7 @@ export const moreProjects: {
   projects: Project[];
 }[] = [
   {
-    era: "Tech Lead at Farmio",
+    era: "Staff Software Engineer at Farmio",
     period: "2025 - now",
     projects: [
       {

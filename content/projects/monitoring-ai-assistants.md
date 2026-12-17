@@ -1,7 +1,7 @@
 ---
 title: "Knowing when an AI assistant has stopped working"
 period: "Nov 2026 to present"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["OpenClaw", "AWS", "OpenTofu", "TypeScript"]
 summary: "Checks that ask whether each assistant's work reached someone, because one can look online while its jobs fail."
 results:

@@ -1,7 +1,7 @@
 ---
 title: "One problem, one case: AI complaint handling"
 period: "Aug to Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "AI SDK", "Effect", "Drizzle", "PostgreSQL"]
 summary: "The AI looks for an open case before it creates a new one, so one problem stays in one place."
 results:

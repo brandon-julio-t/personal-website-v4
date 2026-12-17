@@ -1,7 +1,7 @@
 ---
 title: "Rebuilding the backend while the business kept running"
 period: "Nov 2025 to present"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["Effect", "TypeScript", "Drizzle", "PostgreSQL", "Bun"]
 summary: "Older services were replaced step by step with typed interfaces and background jobs that continue after a restart."
 results:

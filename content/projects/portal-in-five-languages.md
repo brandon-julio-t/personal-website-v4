@@ -1,7 +1,7 @@
 ---
 title: "One portal, five languages"
 period: "Nov 2025 to Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "React Intl", "Next.js"]
 summary: "The whole supplier portal in English, Indonesian, Simplified and Traditional Chinese, and Japanese, with a check that keeps it complete."
 cover: /work/portal-in-five-languages/cover.webp

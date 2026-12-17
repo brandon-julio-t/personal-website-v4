@@ -1,7 +1,7 @@
 ---
 title: "Testing AI like any other part of the product"
 period: "Sep 2025 to present"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack:
   ["TypeScript", "AI evaluation", "Prompt caching", "OpenClaw", "Vercel AI SDK"]
 summary: "Saved tasks run against each model several times, so we compare answers, reliability and cost before changing anything."

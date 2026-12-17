@@ -1,7 +1,7 @@
 ---
 title: "From a won lead to a customer account, typed once"
 period: "Aug to Nov 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "Effect", "PostgreSQL", "Convex", "OpenClaw"]
 summary: "When sales marks a lead as won, its details become a customer account, and a repeated event never creates a second one."
 cover: /work/from-sales-lead-to-customer/cover.webp

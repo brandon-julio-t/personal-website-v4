@@ -1,7 +1,7 @@
 ---
 title: "Finance automation: importing bank payments and pausing overdue customers"
 period: "Aug 2024 to Oct 2026"
-role: "Senior Software Engineer, then Technical Lead at Farmio"
+role: "Senior Software Engineer, then Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Next.js", "Effect", "PostgreSQL", "Drizzle", "Prisma"]
 summary: "Two tools that help finance record the money that arrives and stop late balances from growing."
 results:

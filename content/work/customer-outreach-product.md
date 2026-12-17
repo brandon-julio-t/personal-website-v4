@@ -1,7 +1,7 @@
 ---
 title: "A customer outreach product, from one client to many"
 period: "Sep 2025 to Feb 2026"
-role: "Senior Software Engineer, then Technical Lead. Co-built the client product, and built the multi-company version."
+role: "Senior Software Engineer, then Staff Software Engineer. Co-built the client product, and built the multi-company version."
 stack: ["TypeScript", "Next.js", "React", "Convex", "Twilio", "AI SDK", "PostHog"]
 summary: "A WhatsApp outreach tool with AI replies and a clear handover to people, followed by a rebuild that could serve several companies."
 results:

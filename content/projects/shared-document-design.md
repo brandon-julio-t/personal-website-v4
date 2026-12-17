@@ -1,7 +1,7 @@
 ---
 title: "One design for every business document"
 period: "Feb to Aug 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "Tailwind CSS", "WebAssembly", "PDF generation"]
 summary: "Invoices, statements, purchase orders and route sheets share one document system, with full support for Chinese text."
 cover: /work/shared-document-design/cover.webp

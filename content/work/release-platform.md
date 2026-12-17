@@ -1,7 +1,7 @@
 ---
 title: "A faster, safer release platform"
 period: "Jan 2026 to now"
-role: "Technical Lead. Led and built."
+role: "Staff Software Engineer. Led and built."
 stack: ["AWS", "OpenTofu", "GitHub", "CodeBuild", "CodeDeploy", "TypeScript", "Bun", "Turborepo", "Next.js"]
 summary: "Automated AWS releases with health checks and automatic rollback, with the median time to production cut from 9 to 1.6 minutes."
 results:

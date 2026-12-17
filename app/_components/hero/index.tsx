@@ -45,7 +45,7 @@ export default function Hero() {
             in spare time.
           </>,
           <>
-            <span className="italic">Pragmatic</span> Technical Lead at{" "}
+            <span className="italic">Pragmatic</span> Staff Software Engineer at{" "}
             <Button
               variant="link"
               className="h-fit p-0 text-base underline"

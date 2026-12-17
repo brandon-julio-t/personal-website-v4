@@ -1,7 +1,7 @@
 ---
 title: "Eve: an agent for a supplier's daily work"
 period: "Jul to Sep 2026"
-role: "Tech Lead at Farmio"
+role: "Staff Software Engineer at Farmio"
 stack: ["TypeScript", "React", "AI agents", "Effect", "PostgreSQL"]
 summary: "Staff asked in one sentence, and the agent found the records, made the change and checked the result."
 cover: /work/supplier-operations-agent/cover.webp
