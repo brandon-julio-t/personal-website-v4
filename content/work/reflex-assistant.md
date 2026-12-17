@@ -7,7 +7,6 @@ summary: "An assistant that answers business questions, carries out approved wor
 results:
   - "Opened to 80+ staff and set up for 3 outside companies, each with its own separate assistant"
   - "SGD 40K+ a year in modeled staff time, from 300+ staff messages a day"
-  - "Approval and recovery safeguards on 20+ high-risk actions"
 order: 2
 cover: /work/reflex-assistant/close-up.webp
 coverAlt: "The Reflex mobile app. Someone asks which customers are overdue, and Reflex answers with three names, amounts and days."
@@ -58,7 +57,6 @@ There are three parts:
 - Opened to 80+ staff across Singapore and Hong Kong, and handles 300+ staff messages a day.
 - SGD 40K+ a year in modeled staff time: 1 message in 5 finishes a task and saves 4 minutes.
 - Set up for 3 outside companies.
-- Approval and recovery safeguards cover 20+ high-risk actions, such as payments and order changes.
 - In an early staff version, a manager asked a sales question in the team chat and got the answer there.
 
 ## What I'd do next
